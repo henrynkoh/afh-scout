@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98532",
+  "mls_id": "2505017",
+  "address": "207 Tillicum Dr, Chehalis, WA 98532",
+  "street": "207 Tillicum Dr",
+  "city": "Chehalis",
+  "state": "WA",
+  "zip": "98532",
+  "price": 565000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1659,
+  "lot_acres": 4.97,
+  "on_market": "2026-04-09T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.64985,
+  "lon": -122.926499,
+  "hero": "https://bpp.mlsgrid.com/images/NWM158296469/35867ed3-d250-46eb-8efb-515cfb003cac.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/207-Tillicum-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 565000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

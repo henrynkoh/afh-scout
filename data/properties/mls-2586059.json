@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2586059",
+  "address": "3619 55th Ct SE, Olympia, WA 98501",
+  "street": "3619 55th Ct SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 519000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2081,
+  "lot_acres": 0.22,
+  "on_market": "2026-09-23T00:00:00.000Z",
+  "price_change": -30950,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.998559,
+  "lon": -122.843482,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163068157/3c05bb6c-a6b5-4de5-9597-75a51af8ba7d.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/3619-55th-Ct-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "3619-55th-ct-se-olympia-wa-98501",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 519000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-03",
+    "best_score": 4.863087002226049,
+    "verdict": "PASS",
+    "best_case": "At asking $519,000, best tested rent $6,000/mo -> score 4.9/10, $1,281/mo cash flow, IRR 5.2%",
+    "asking_score": 4.863087002226049,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 519000,
+      "rent": 6000,
+      "score": 4.86,
+      "npv": 56178,
+      "irr": 5.22,
+      "cf_mo": 1281,
+      "roi_pct": 125
+    },
+    "grid_best_score": 6.475029954689725,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6550,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 230130,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.48,
+        "irr": 7.69,
+        "cf_mo": 1718
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.82,
+        "irr": 6.74,
+        "cf_mo": 1560
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.22,
+        "irr": 5.86,
+        "cf_mo": 1402
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.76,
+        "irr": 5.03,
+        "cf_mo": 1243
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.51,
+        "irr": 4.55,
+        "cf_mo": 1225
+      }
+    ]
+  }
+}

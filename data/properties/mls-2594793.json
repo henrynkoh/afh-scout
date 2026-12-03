@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98531",
+  "mls_id": "2594793",
+  "address": "1443 Salzer Creek Loop, Centralia, WA 98531",
+  "street": "1443 Salzer Creek Loop",
+  "city": "Centralia",
+  "state": "WA",
+  "zip": "98531",
+  "price": 434990,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1907,
+  "lot_acres": 0.09,
+  "on_market": "2026-10-15T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 79,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.700335,
+  "lon": -122.952404,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163592739/768400d4-0ddf-4af0-9b82-bb65ba262c6f.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98531",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/1443-Salzer-Creek-Loop%2C-Centralia%2C-WA-98531_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 434990,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$79/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

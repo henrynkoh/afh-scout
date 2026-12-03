@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98532",
+  "mls_id": "2594804",
+  "address": "116 Pine Hollow Dr, Chehalis, WA 98532",
+  "street": "116 Pine Hollow Dr",
+  "city": "Chehalis",
+  "state": "WA",
+  "zip": "98532",
+  "price": 484990,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2155,
+  "lot_acres": 0.11,
+  "on_market": "2026-10-15T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 75,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.610112,
+  "lon": -122.902618,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163593425/ebe023cc-a465-42ce-bd9b-ddce43522e92.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/116-Pine-Hollow-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "slug": "116-pine-hollow-dr-chehalis-wa-98532",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 484990,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$75/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-03",
+    "best_score": 5.264718848948598,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $484,990, best tested rent $6,000/mo -> score 5.3/10, $1,422/mo cash flow, IRR 5.9%",
+    "asking_score": 5.264718848948598,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 484990,
+      "rent": 6000,
+      "score": 5.26,
+      "npv": 60845,
+      "irr": 5.93,
+      "cf_mo": 1422,
+      "roi_pct": 128.1
+    },
+    "grid_best_score": 6.1423421096130975,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6375,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 220947,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.14,
+        "irr": 7.22,
+        "cf_mo": 1643
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.51,
+        "irr": 6.28,
+        "cf_mo": 1485
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.97,
+        "irr": 5.41,
+        "cf_mo": 1327
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.52,
+        "irr": 4.6,
+        "cf_mo": 1168
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.26,
+        "irr": 4.07,
+        "cf_mo": 1150
+      }
+    ]
+  }
+}

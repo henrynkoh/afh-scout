@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98531",
+  "mls_id": "2548585",
+  "address": "1421 Salzer Creek Loop, Centralia, WA 98531",
+  "street": "1421 Salzer Creek Loop",
+  "city": "Centralia",
+  "state": "WA",
+  "zip": "98531",
+  "price": 479990,
+  "status": "Active",
+  "beds": 5,
+  "baths": 3,
+  "sqft": 2621,
+  "lot_acres": 0.09,
+  "on_market": "2026-07-03T00:00:00.000Z",
+  "price_change": -30000,
+  "hoa_monthly": 79,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.700691,
+  "lon": -122.952404,
+  "hero": "https://bpp.mlsgrid.com/images/NWM160851424/e6510380-9fbf-4855-bcd0-6cded5cf0032.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98531",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/1421-Salzer-Creek-Loop%2C-Centralia%2C-WA-98531_rb/",
+  "slug": "1421-salzer-creek-loop-centralia-wa-98531",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 479990,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 5,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$79/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-03",
+    "best_score": 5.362458973462461,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $479,990, best tested rent $6,000/mo -> score 5.4/10, $1,449/mo cash flow, IRR 6.1%",
+    "asking_score": 5.362458973462461,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 479990,
+      "rent": 6000,
+      "score": 5.36,
+      "npv": 61978,
+      "irr": 6.08,
+      "cf_mo": 1449,
+      "roi_pct": 128.8
+    },
+    "grid_best_score": 6.124815612740566,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6350,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 219597,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.12,
+        "irr": 7.19,
+        "cf_mo": 1639
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.49,
+        "irr": 6.26,
+        "cf_mo": 1481
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.96,
+        "irr": 5.39,
+        "cf_mo": 1323
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.51,
+        "irr": 4.58,
+        "cf_mo": 1164
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.25,
+        "irr": 4.04,
+        "cf_mo": 1146
+      }
+    ]
+  }
+}

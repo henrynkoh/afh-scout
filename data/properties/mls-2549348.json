@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2549348",
+  "address": "2520 28th Ave SE, Olympia, WA 98501",
+  "street": "2520 28th Ave SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 444950,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1563,
+  "lot_acres": 0.16,
+  "on_market": "2026-07-30T00:00:00.000Z",
+  "price_change": -15000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.024937,
+  "lon": -122.865862,
+  "hero": "https://bpp.mlsgrid.com/images/NWM160894332/3b29e693-91d5-4b1c-b8bb-2702df68966c.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/2520-28th-Ave-SE%2C-Olympia%2C-WA-98501_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 444950,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}
