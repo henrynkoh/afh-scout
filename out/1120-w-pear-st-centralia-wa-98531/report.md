@@ -1,6 +1,6 @@
 # AFH feasibility: 1120 W Pear St, Centralia, WA 98531
 
-Run 2026-12-03 · NWMLS · NWMLS #2606094 · 
+Run 2026-12-09 · NWMLS · NWMLS #2606094 · 
 
 List price **$479,900** · 4 bd / 2 ba · 2228 sf · ? built · ? County · garage: no / unknown
 

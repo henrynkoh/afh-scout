@@ -7,14 +7,14 @@
   "city": "Chehalis",
   "state": "WA",
   "zip": "98532",
-  "price": 434990,
+  "price": 439990,
   "status": "Active",
   "beds": 3,
   "baths": 3,
   "sqft": 2155,
   "lot_acres": 0.12,
   "on_market": "2026-04-17T00:00:00.000Z",
-  "price_change": -15000,
+  "price_change": 5000,
   "hoa_monthly": 75,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,14 +22,14 @@
   "lon": -122.902622,
   "hero": "https://bpp.mlsgrid.com/images/NWM158473065/699dee22-8591-45c2-8506-39e75af632c8.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/126-Pine-Hollow-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/126-Pine-Hollow-Dr%2C-Chehalis%2C-WA-98532_rb/",
   "screen": {
     "pass": false,
     "checks": [
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 434990,
+        "value": 439990,
         "rule": "$450,000 - $550,000"
       },
       {

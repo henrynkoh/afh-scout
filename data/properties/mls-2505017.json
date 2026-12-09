@@ -7,14 +7,14 @@
   "city": "Chehalis",
   "state": "WA",
   "zip": "98532",
-  "price": 565000,
+  "price": 559000,
   "status": "Active",
   "beds": 3,
   "baths": 2,
   "sqft": 1659,
   "lot_acres": 4.97,
   "on_market": "2026-04-09T00:00:00.000Z",
-  "price_change": -10000,
+  "price_change": -6000,
   "hoa_monthly": null,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,14 +22,14 @@
   "lon": -122.926499,
   "hero": "https://bpp.mlsgrid.com/images/NWM158296469/35867ed3-d250-46eb-8efb-515cfb003cac.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
-  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/207-Tillicum-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/207-Tillicum-Dr%2C-Chehalis%2C-WA-98532_rb/",
   "screen": {
     "pass": false,
     "checks": [
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 565000,
+        "value": 559000,
         "rule": "$450,000 - $550,000"
       },
       {

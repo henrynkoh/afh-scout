@@ -1,0 +1,148 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2579909",
+  "address": "5611 Devonshire St SE, Olympia, WA 98501",
+  "street": "5611 Devonshire St SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 450000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1638,
+  "lot_acres": 0.11,
+  "on_market": "2026-09-09T00:00:00.000Z",
+  "price_change": -12500,
+  "hoa_monthly": 125,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.998085,
+  "lon": -122.851028,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162681311/dabfbff2-8f01-4439-a1e8-ed24d415408e.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/5611-Devonshire-St-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "5611-devonshire-st-se-olympia-wa-98501",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 450000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$125/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-09",
+    "best_score": 5.924841926198374,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $450,000, best tested rent $6,000/mo -> score 5.9/10, $1,593/mo cash flow, IRR 6.9%",
+    "asking_score": 5.924841926198374,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 450000,
+      "rent": 6000,
+      "score": 5.92,
+      "npv": 67373,
+      "irr": 6.9,
+      "cf_mo": 1593,
+      "roi_pct": 132.4
+    },
+    "grid_best_score": 5.924841926198374,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6175,
+    "max_price_at_top_rent": 430000,
+    "cash_needed": 211500,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 5.92,
+        "irr": 6.9,
+        "cf_mo": 1593
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.29,
+        "irr": 5.98,
+        "cf_mo": 1435
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.81,
+        "irr": 5.12,
+        "cf_mo": 1277
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.35,
+        "irr": 4.32,
+        "cf_mo": 1118
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.09,
+        "irr": 3.75,
+        "cf_mo": 1100
+      }
+    ]
+  }
+}

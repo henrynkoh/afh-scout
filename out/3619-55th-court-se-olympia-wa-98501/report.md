@@ -1,6 +1,6 @@
 # AFH feasibility: 3619 55th Court SE, Olympia, WA 98501
 
-Run 2026-12-03 · Zillow · NWMLS #2586059 · https://www.zillow.com/homedetails/3619-55th-Ct-SE-Olympia-WA-98501/49371549_zpid/
+Run 2026-12-09 · Zillow · NWMLS #2586059 · https://www.zillow.com/homedetails/3619-55th-Ct-SE-Olympia-WA-98501/49371549_zpid/
 
 List price **$549,950** · 4 bd / 3 ba · 2081 sf · ? built · Thurston County · garage: yes
 

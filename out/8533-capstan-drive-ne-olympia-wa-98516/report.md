@@ -1,6 +1,6 @@
 # AFH feasibility: 8533 Capstan Drive NE, Olympia, WA 98516
 
-Run 2026-12-03 · NWMLS · NWMLS #2583332 · 
+Run 2026-12-09 · NWMLS · NWMLS #2583332 · 
 
 List price **$495,000** · 3 bd / 2 ba · 1500 sf · ? built · ? County · garage: no / unknown
 
