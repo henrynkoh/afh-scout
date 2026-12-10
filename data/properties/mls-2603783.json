@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98502",
+  "mls_id": "2603783",
+  "address": "713 Dundee Rd NW, Olympia, WA 98502",
+  "street": "713 Dundee Rd NW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98502",
+  "price": 437000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 960,
+  "lot_acres": 0.17,
+  "on_market": "2026-11-15T00:00:00.000Z",
+  "price_change": -2000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.051964,
+  "lon": -122.934476,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164141639/3ac78272-7c6b-4f92-b1f2-ebfccb0111af.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98502",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/713-Dundee-Rd-NW%2C-Olympia%2C-WA-98502_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 437000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

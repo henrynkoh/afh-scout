@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2602295",
+  "address": "7441 45th Ave SE, Lacey, WA 98503",
+  "street": "7441 45th Ave SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 450000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1456,
+  "lot_acres": 0.26,
+  "on_market": "2026-11-09T00:00:00.000Z",
+  "price_change": -20000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.006622,
+  "lon": -122.781241,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164053339/8ce0a21a-ab98-4c04-8cde-90a3c10e871f.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/7441-45th-Ave-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "7441-45th-ave-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 450000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-10",
+    "best_score": 6.475029954689725,
+    "verdict": "CONDITIONAL",
+    "best_case": "At asking $450,000, best tested rent $6,000/mo -> score 6.5/10, $1,718/mo cash flow, IRR 7.7%",
+    "asking_score": 6.475029954689725,
+    "asking_verdict": "CONDITIONAL",
+    "asking_case": {
+      "price": 450000,
+      "rent": 6000,
+      "score": 6.48,
+      "npv": 75312,
+      "irr": 7.69,
+      "cf_mo": 1718,
+      "roi_pct": 136.2
+    },
+    "grid_best_score": 6.475029954689725,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6000,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 211500,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.48,
+        "irr": 7.69,
+        "cf_mo": 1718
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.82,
+        "irr": 6.74,
+        "cf_mo": 1560
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.22,
+        "irr": 5.86,
+        "cf_mo": 1402
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.76,
+        "irr": 5.03,
+        "cf_mo": 1243
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.51,
+        "irr": 4.55,
+        "cf_mo": 1225
+      }
+    ]
+  }
+}

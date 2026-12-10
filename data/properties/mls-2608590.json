@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2608590",
+  "address": "5026 Viewridge Dr SE, Olympia, WA 98501",
+  "street": "5026 Viewridge Dr SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 500000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1358,
+  "lot_acres": 0.24,
+  "on_market": "2026-12-09T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 15,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.002233,
+  "lon": -122.835922,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164425621/01627944-94fd-4f0a-b9eb-7601fb94d5c6.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/5026-Viewridge-Dr-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "5026-viewridge-dr-se-olympia-wa-98501",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 500000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$15/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-10",
+    "best_score": 5.1711080478556015,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $500,000, best tested rent $6,000/mo -> score 5.2/10, $1,387/mo cash flow, IRR 5.8%",
+    "asking_score": 5.1711080478556015,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 500000,
+      "rent": 6000,
+      "score": 5.17,
+      "npv": 60494,
+      "irr": 5.77,
+      "cf_mo": 1387,
+      "roi_pct": 127.4
+    },
+    "grid_best_score": 6.4078752892784,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6425,
+    "max_price_at_top_rent": 445000,
+    "cash_needed": 225000,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.41,
+        "irr": 7.6,
+        "cf_mo": 1703
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.75,
+        "irr": 6.65,
+        "cf_mo": 1545
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.17,
+        "irr": 5.77,
+        "cf_mo": 1387
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.71,
+        "irr": 4.94,
+        "cf_mo": 1228
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.46,
+        "irr": 4.45,
+        "cf_mo": 1210
+      }
+    ]
+  }
+}

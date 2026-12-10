@@ -1,6 +1,6 @@
 # AFH feasibility: 3405 Lynn Ct NE, Lacey, WA 98516
 
-Run 2026-12-09 · NWMLS · NWMLS #2595708 · 
+Run 2026-12-10 · NWMLS · NWMLS #2595708 · 
 
 List price **$479,485** · 3 bd / 2 ba · 1401 sf · ? built · ? County · garage: no / unknown
 

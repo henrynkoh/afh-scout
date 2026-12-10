@@ -1,0 +1,148 @@
+{
+  "source": "NWMLS",
+  "source_area": "98502",
+  "mls_id": "2603096",
+  "address": "406 Sunbeam St NW, Olympia, WA 98502",
+  "street": "406 Sunbeam St NW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98502",
+  "price": 549950,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2330,
+  "lot_acres": 0.11,
+  "on_market": "2026-11-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 107,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.049582,
+  "lon": -122.966115,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164094541/a6eeb1b5-c414-46b2-87d6-4463055abf8c.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98502",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/406-Sunbeam-St-NW%2C-Olympia%2C-WA-98502_rb/",
+  "slug": "406-sunbeam-st-nw-olympia-wa-98502",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 549950,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$107/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-10",
+    "best_score": 3.9001834197027816,
+    "verdict": "PASS",
+    "best_case": "At asking $549,950, best tested rent $6,000/mo -> score 3.9/10, $978/mo cash flow, IRR 3.7%",
+    "asking_score": 3.9001834197027816,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 549950,
+      "rent": 6000,
+      "score": 3.9,
+      "npv": 40798,
+      "irr": 3.67,
+      "cf_mo": 978,
+      "roi_pct": 117.6
+    },
+    "grid_best_score": 6.0027458981722,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6925,
+    "max_price_at_top_rent": 430000,
+    "cash_needed": 238487,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6,
+        "irr": 7.02,
+        "cf_mo": 1611
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.37,
+        "irr": 6.09,
+        "cf_mo": 1453
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.87,
+        "irr": 5.22,
+        "cf_mo": 1295
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.41,
+        "irr": 4.42,
+        "cf_mo": 1136
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.15,
+        "irr": 3.87,
+        "cf_mo": 1118
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2602258",
+  "address": "2003 Sycamore St SE, Lacey, WA 98503",
+  "street": "2003 Sycamore St SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 445000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1180,
+  "lot_acres": 0.27,
+  "on_market": "2026-11-12T00:00:00.000Z",
+  "price_change": -15000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.028718,
+  "lon": -122.813528,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164051171/72209e55-0905-4d51-a02a-4335c67d8505.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/2003-Sycamore-St-SE%2C-Lacey%2C-WA-98503_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 445000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

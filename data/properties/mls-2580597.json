@@ -1,0 +1,148 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2580597",
+  "address": "4634 Rochelle St SE, Lacey, WA 98503",
+  "street": "4634 Rochelle St SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 525000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2010,
+  "lot_acres": 0.09,
+  "on_market": "2026-09-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 112,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.005864,
+  "lon": -122.825799,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162723057/d5de31c5-9c47-4da3-be7c-5589aa295461.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/4634-Rochelle-St-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "4634-rochelle-st-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 525000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$112/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-10",
+    "best_score": 4.3954662734593,
+    "verdict": "PASS",
+    "best_case": "At asking $525,000, best tested rent $6,000/mo -> score 4.4/10, $1,131/mo cash flow, IRR 4.4%",
+    "asking_score": 4.3954662734593,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 525000,
+      "rent": 6000,
+      "score": 4.4,
+      "npv": 47400,
+      "irr": 4.39,
+      "cf_mo": 1131,
+      "roi_pct": 121
+    },
+    "grid_best_score": 5.981061185462636,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6750,
+    "max_price_at_top_rent": 430000,
+    "cash_needed": 231750,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 5.98,
+        "irr": 6.98,
+        "cf_mo": 1606
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.35,
+        "irr": 6.06,
+        "cf_mo": 1448
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.85,
+        "irr": 5.19,
+        "cf_mo": 1290
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.4,
+        "irr": 4.39,
+        "cf_mo": 1131
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.14,
+        "irr": 3.83,
+        "cf_mo": 1113
+      }
+    ]
+  }
+}
