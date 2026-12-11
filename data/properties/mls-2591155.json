@@ -1,0 +1,148 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2591155",
+  "address": "4628 Durham St SE, Lacey, WA 98503",
+  "street": "4628 Durham St SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 484950,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1868,
+  "lot_acres": 0.09,
+  "on_market": "2026-10-07T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": 112,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.005391,
+  "lon": -122.82771,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163380615/78558526-61b5-4464-bdab-c96a8f4acb2a.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4628-Durham-St-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "4628-durham-st-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 484950,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$112/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-11",
+    "best_score": 5.139108844623678,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $484,950, best tested rent $6,000/mo -> score 5.1/10, $1,385/mo cash flow, IRR 5.7%",
+    "asking_score": 5.139108844623678,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 484950,
+      "rent": 6000,
+      "score": 5.14,
+      "npv": 58507,
+      "irr": 5.71,
+      "cf_mo": 1385,
+      "roi_pct": 127
+    },
+    "grid_best_score": 5.981061185462636,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6425,
+    "max_price_at_top_rent": 430000,
+    "cash_needed": 220937,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 5.98,
+        "irr": 6.98,
+        "cf_mo": 1606
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.35,
+        "irr": 6.06,
+        "cf_mo": 1448
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.85,
+        "irr": 5.19,
+        "cf_mo": 1290
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.4,
+        "irr": 4.39,
+        "cf_mo": 1131
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.14,
+        "irr": 3.83,
+        "cf_mo": 1113
+      }
+    ]
+  }
+}

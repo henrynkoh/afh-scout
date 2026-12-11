@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98506",
+  "mls_id": "2605566",
+  "address": "3333 Cherry Blossom Dr NE, Olympia, WA 98506",
+  "street": "3333 Cherry Blossom Dr NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98506",
+  "price": 429900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1296,
+  "lot_acres": 0.17,
+  "on_market": "2026-11-21T00:00:00.000Z",
+  "price_change": -20000,
+  "hoa_monthly": 5,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.061748,
+  "lon": -122.847432,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164246239/4d856ca2-283e-4732-b48c-55a20ec59ced.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98506",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3333-Cherry-Blossom-Dr-NE%2C-Olympia%2C-WA-98506_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 429900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$5/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

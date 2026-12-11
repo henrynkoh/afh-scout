@@ -1,6 +1,6 @@
 # AFH feasibility: 120 Joy Ln, Chehalis, WA 98532
 
-Run 2026-12-10 · NWMLS · NWMLS #2542504 · 
+Run 2026-12-11 · NWMLS · NWMLS #2542504 · 
 
 List price **$519,999** · 3 bd / 2 ba · 2112 sf · ? built · ? County · garage: no / unknown
 

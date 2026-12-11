@@ -1,6 +1,6 @@
 # AFH feasibility: 850 SW 18th Street, Chehalis, WA 98532
 
-Run 2026-12-10 · Zillow · NWMLS #2593560 · https://www.zillow.com/homedetails/850-SW-18th-St-Chehalis-WA-98532/61016812_zpid/
+Run 2026-12-11 · Zillow · NWMLS #2593560 · https://www.zillow.com/homedetails/850-SW-18th-St-Chehalis-WA-98532/61016812_zpid/
 
 List price **$499,000** · 3 bd / 2 ba · 2094 sf · ? built · Lewis County · garage: yes
 

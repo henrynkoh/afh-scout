@@ -1,6 +1,6 @@
 # AFH feasibility: 211 Tilley Ave, Centralia, WA 98531
 
-Run 2026-12-10 · NWMLS · NWMLS #2601037 · 
+Run 2026-12-11 · NWMLS · NWMLS #2601037 · 
 
 List price **$464,999** · 3 bd / 3 ba · 1871 sf · ? built · ? County · garage: no / unknown
 

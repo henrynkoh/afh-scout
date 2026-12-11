@@ -1,6 +1,6 @@
 # AFH feasibility: 4048 Debbie Ct SE, Olympia, WA 98501
 
-Run 2026-12-10 · NWMLS · NWMLS #2578944 · 
+Run 2026-12-11 · NWMLS · NWMLS #2578944 · 
 
 List price **$485,000** · 3 bd / 2 ba · 1547 sf · ? built · ? County · garage: no / unknown
 

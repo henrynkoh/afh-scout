@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2604734",
+  "address": "2225 Pleasanton Ct SE, Lacey, WA 98503",
+  "street": "2225 Pleasanton Ct SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 575000,
+  "status": "Active",
+  "beds": 5,
+  "baths": 3,
+  "sqft": 2662,
+  "lot_acres": 0.12,
+  "on_market": "2026-11-19T00:00:00.000Z",
+  "price_change": -25000,
+  "hoa_monthly": 58.333333333333336,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.027979,
+  "lon": -122.768819,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164192428/a92dae79-3acf-41b9-976a-2c76776153a8.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/2225-Pleasanton-Ct-SE%2C-Lacey%2C-WA-98503_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 575000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 5,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$58.333333333333336/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

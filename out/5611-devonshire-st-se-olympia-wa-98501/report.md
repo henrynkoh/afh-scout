@@ -1,6 +1,6 @@
 # AFH feasibility: 5611 Devonshire St SE, Olympia, WA 98501
 
-Run 2026-12-10 · NWMLS · NWMLS #2579909 · 
+Run 2026-12-11 · NWMLS · NWMLS #2579909 · 
 
 List price **$450,000** · 3 bd / 2 ba · 1638 sf · ? built · ? County · garage: no / unknown
 

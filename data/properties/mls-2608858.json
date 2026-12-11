@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98532",
+  "mls_id": "2608858",
+  "address": "122 Wind River Dr, Chehalis, WA 98532",
+  "street": "122 Wind River Dr",
+  "city": "Chehalis",
+  "state": "WA",
+  "zip": "98532",
+  "price": 489000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2143,
+  "lot_acres": 0.14,
+  "on_market": "2026-12-10T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 50.333333333333336,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.611112,
+  "lon": -122.904657,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164441718/06f23a15-0130-4066-b796-f4d8661237ef.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/122-Wind-River-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "slug": "122-wind-river-dr-chehalis-wa-98532",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 489000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$50.333333333333336/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-11",
+    "best_score": 5.268738389499249,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $489,000, best tested rent $6,000/mo -> score 5.3/10, $1,421/mo cash flow, IRR 5.9%",
+    "asking_score": 5.268738389499249,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 489000,
+      "rent": 6000,
+      "score": 5.27,
+      "npv": 61300,
+      "irr": 5.94,
+      "cf_mo": 1421,
+      "roi_pct": 128.2
+    },
+    "grid_best_score": 6.2509077554202435,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6375,
+    "max_price_at_top_rent": 440000,
+    "cash_needed": 222030,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.25,
+        "irr": 7.38,
+        "cf_mo": 1668
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.61,
+        "irr": 6.43,
+        "cf_mo": 1510
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.05,
+        "irr": 5.56,
+        "cf_mo": 1351
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.6,
+        "irr": 4.74,
+        "cf_mo": 1193
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.34,
+        "irr": 4.23,
+        "cf_mo": 1174
+      }
+    ]
+  }
+}
