@@ -1,6 +1,6 @@
 # AFH feasibility: 1421 Salzer Creek Loop, Centralia, WA 98531
 
-Run 2026-12-11 · NWMLS · NWMLS #2548585 · 
+Run 2026-12-12 · NWMLS · NWMLS #2548585 · 
 
 List price **$479,990** · 5 bd / 3 ba · 2621 sf · ? built · ? County · garage: no / unknown
 

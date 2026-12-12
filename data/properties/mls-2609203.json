@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2609203",
+  "address": "4343 Highline Dr SE, Olympia, WA 98501",
+  "street": "4343 Highline Dr SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 560000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2192,
+  "lot_acres": 0.23,
+  "on_market": "2026-12-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.008354,
+  "lon": -122.854573,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164463011/92799812-1471-483c-9e51-b04e4e312494.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4343-Highline-Dr-SE%2C-Olympia%2C-WA-98501_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 560000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

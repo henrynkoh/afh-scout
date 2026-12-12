@@ -1,6 +1,6 @@
 # AFH feasibility: 318 Ranger Dr SE, Olympia, WA 98503
 
-Run 2026-12-11 · NWMLS · NWMLS #2567863 · 
+Run 2026-12-12 · NWMLS · NWMLS #2567863 · 
 
 List price **$499,000** · 3 bd / 2 ba · 1869 sf · ? built · ? County · garage: no / unknown
 

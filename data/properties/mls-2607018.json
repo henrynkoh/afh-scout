@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2607018",
+  "address": "4698 Lambskin St SW, Tumwater, WA 98512",
+  "street": "4698 Lambskin St SW",
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": "98512",
+  "price": 525000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2297,
+  "lot_acres": 0.11,
+  "on_market": "2026-12-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 75,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.006549,
+  "lon": -122.934313,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164333698/67428e62-ae0e-441b-8207-f8a3867d8d45.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4698-Lambskin-St-SW%2C-Tumwater%2C-WA-98512_rb/",
+  "slug": "4698-lambskin-st-sw-tumwater-wa-98512",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 525000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$75/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 4.522615976120759,
+    "verdict": "PASS",
+    "best_case": "At asking $525,000, best tested rent $6,000/mo -> score 4.5/10, $1,168/mo cash flow, IRR 4.6%",
+    "asking_score": 4.522615976120759,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 525000,
+      "rent": 6000,
+      "score": 4.52,
+      "npv": 49750,
+      "irr": 4.6,
+      "cf_mo": 1168,
+      "roi_pct": 122
+    },
+    "grid_best_score": 6.1423421096130975,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6700,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 231750,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.14,
+        "irr": 7.22,
+        "cf_mo": 1643
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.51,
+        "irr": 6.28,
+        "cf_mo": 1485
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.97,
+        "irr": 5.41,
+        "cf_mo": 1327
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.52,
+        "irr": 4.6,
+        "cf_mo": 1168
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.26,
+        "irr": 4.07,
+        "cf_mo": 1150
+      }
+    ]
+  }
+}

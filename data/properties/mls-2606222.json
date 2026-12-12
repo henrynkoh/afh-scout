@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2606222",
+  "address": "7107 Country Village Dr SW, Tumwater, WA 98512",
+  "street": "7107 Country Village Dr SW",
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": "98512",
+  "price": 575000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1717,
+  "lot_acres": 0.1,
+  "on_market": "2026-12-03T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 60,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.983204,
+  "lon": -122.946256,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164287797/b43d53a5-0bd2-437d-84fe-cbcfa4d6f488.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/7107-Country-Village-Dr-SW%2C-Tumwater%2C-WA-98512_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 575000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$60/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

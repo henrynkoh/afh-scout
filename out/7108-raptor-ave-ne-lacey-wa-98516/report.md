@@ -1,6 +1,6 @@
 # AFH feasibility: 7108 Raptor Ave NE, Lacey, WA 98516
 
-Run 2026-12-11 · NWMLS · NWMLS #2591324 · 
+Run 2026-12-12 · NWMLS · NWMLS #2591324 · 
 
 List price **$539,950** · 4 bd / 3 ba · 2303 sf · ? built · ? County · garage: no / unknown
 

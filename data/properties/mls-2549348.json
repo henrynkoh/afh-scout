@@ -7,7 +7,7 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98501",
-  "price": 444950,
+  "price": 429950,
   "status": "Active",
   "beds": 3,
   "baths": 3,
@@ -22,14 +22,14 @@
   "lon": -122.865862,
   "hero": "https://bpp.mlsgrid.com/images/NWM160894332/3b29e693-91d5-4b1c-b8bb-2702df68966c.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/2520-28th-Ave-SE%2C-Olympia%2C-WA-98501_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/2520-28th-Ave-SE%2C-Olympia%2C-WA-98501_rb/",
   "screen": {
     "pass": false,
     "checks": [
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 444950,
+        "value": 429950,
         "rule": "$450,000 - $550,000"
       },
       {

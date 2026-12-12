@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2592566",
+  "address": "2248 Lakemoor Dr SW, Olympia, WA 98512",
+  "street": "2248 Lakemoor Dr SW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98512",
+  "price": 534000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2208,
+  "lot_acres": 0.33,
+  "on_market": "2026-10-08T00:00:00.000Z",
+  "price_change": -5000,
+  "hoa_monthly": 63.333333333333336,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.035475,
+  "lon": -122.949849,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163462312/c7676d41-5a45-48e2-99df-d3dd63daff07.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/2248-Lakemoor-Dr-SW%2C-Olympia%2C-WA-98512_rb/",
+  "slug": "2248-lakemoor-dr-sw-olympia-wa-98512",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 534000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$63.333333333333336/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 4.38086352992964,
+    "verdict": "PASS",
+    "best_case": "At asking $534,000, best tested rent $6,000/mo -> score 4.4/10, $1,123/mo cash flow, IRR 4.4%",
+    "asking_score": 4.38086352992964,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 534000,
+      "rent": 6000,
+      "score": 4.38,
+      "npv": 47995,
+      "irr": 4.39,
+      "cf_mo": 1123,
+      "roi_pct": 121
+    },
+    "grid_best_score": 6.1935865964437715,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6750,
+    "max_price_at_top_rent": 440000,
+    "cash_needed": 234180,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.19,
+        "irr": 7.29,
+        "cf_mo": 1655
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.56,
+        "irr": 6.35,
+        "cf_mo": 1497
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.01,
+        "irr": 5.48,
+        "cf_mo": 1338
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.56,
+        "irr": 4.67,
+        "cf_mo": 1180
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.3,
+        "irr": 4.15,
+        "cf_mo": 1161
+      }
+    ]
+  }
+}

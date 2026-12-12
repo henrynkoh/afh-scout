@@ -1,6 +1,6 @@
 # AFH feasibility: 9056 Buttercup St SE, Tumwater, WA 98501
 
-Run 2026-12-11 · NWMLS · NWMLS #2594256 · 
+Run 2026-12-12 · NWMLS · NWMLS #2594256 · 
 
 List price **$549,950** · 3 bd / 3 ba · 2521 sf · ? built · ? County · garage: no / unknown
 

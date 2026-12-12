@@ -1,6 +1,6 @@
 # AFH feasibility: 3506 Rodcin Ave, Centralia, WA 98531
 
-Run 2026-12-11 · NWMLS · NWMLS #2576038 · 
+Run 2026-12-12 · NWMLS · NWMLS #2576038 · 
 
 List price **$465,000** · 3 bd / 3 ba · 2452 sf · ? built · ? County · garage: no / unknown
 

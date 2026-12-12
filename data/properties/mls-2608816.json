@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2608816",
+  "address": "5315 Parkside Dr SE, Lacey, WA 98503",
+  "street": "5315 Parkside Dr SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 475000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1762,
+  "lot_acres": 0.08,
+  "on_market": "2026-12-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 65,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.999888,
+  "lon": -122.816671,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164438623/c1e89d92-e23d-4a6e-8d87-e53f952e1351.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/5315-Parkside-Dr-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "5315-parkside-dr-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 475000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$65/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 5.549680153714857,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $475,000, best tested rent $6,000/mo -> score 5.5/10, $1,495/mo cash flow, IRR 6.3%",
+    "asking_score": 5.549680153714857,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 475000,
+      "rent": 6000,
+      "score": 5.55,
+      "npv": 64251,
+      "irr": 6.34,
+      "cf_mo": 1495,
+      "roi_pct": 130
+    },
+    "grid_best_score": 6.186254510434401,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6275,
+    "max_price_at_top_rent": 440000,
+    "cash_needed": 218250,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.19,
+        "irr": 7.28,
+        "cf_mo": 1653
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.55,
+        "irr": 6.34,
+        "cf_mo": 1495
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.01,
+        "irr": 5.47,
+        "cf_mo": 1337
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.55,
+        "irr": 4.66,
+        "cf_mo": 1178
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.29,
+        "irr": 4.13,
+        "cf_mo": 1160
+      }
+    ]
+  }
+}

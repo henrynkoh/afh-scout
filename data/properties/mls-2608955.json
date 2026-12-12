@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2608955",
+  "address": "1718 Diamond Rd SE, Lacey, WA 98503",
+  "street": "1718 Diamond Rd SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 500000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1748,
+  "lot_acres": 0.21,
+  "on_market": "2026-12-11T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 2.0833333333333335,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.030708,
+  "lon": -122.798337,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164448052/9b982400-a2e4-4973-a907-7906f758efdd.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/1718-Diamond-Rd-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "1718-diamond-rd-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 500000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$2.0833333333333335/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 5.214318300270322,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $500,000, best tested rent $6,000/mo -> score 5.2/10, $1,400/mo cash flow, IRR 5.8%",
+    "asking_score": 5.214318300270322,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 500000,
+      "rent": 6000,
+      "score": 5.21,
+      "npv": 61314,
+      "irr": 5.84,
+      "cf_mo": 1400,
+      "roi_pct": 127.8
+    },
+    "grid_best_score": 6.465684484756192,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6400,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 225000,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.47,
+        "irr": 7.68,
+        "cf_mo": 1716
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.81,
+        "irr": 6.73,
+        "cf_mo": 1558
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.21,
+        "irr": 5.84,
+        "cf_mo": 1400
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.75,
+        "irr": 5.02,
+        "cf_mo": 1241
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.51,
+        "irr": 4.54,
+        "cf_mo": 1222
+      }
+    ]
+  }
+}

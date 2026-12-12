@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98513",
+  "mls_id": "2530000",
+  "address": "8305 Sweetbrier Loop SE, Olympia, WA 98513",
+  "street": "8305 Sweetbrier Loop SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98513",
+  "price": 519999,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1897,
+  "lot_acres": 0.12,
+  "on_market": "2026-05-26T00:00:00.000Z",
+  "price_change": -5001,
+  "hoa_monthly": 99.33333333333333,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.0315,
+  "lon": -122.763789,
+  "hero": "https://bpp.mlsgrid.com/images/NWM159752354/09566fa3-9ab3-4839-a2b3-bbe80ffe4a4e.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8305-Sweetbrier-Loop-SE%2C-Olympia%2C-WA-98513_rb/",
+  "slug": "8305-sweetbrier-loop-se-olympia-wa-98513",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 519999,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$99.33333333333333/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 4.533335930758869,
+    "verdict": "PASS",
+    "best_case": "At asking $519,999, best tested rent $6,000/mo -> score 4.5/10, $1,176/mo cash flow, IRR 4.6%",
+    "asking_score": 4.533335930758869,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 519999,
+      "rent": 6000,
+      "score": 4.53,
+      "npv": 49591,
+      "irr": 4.62,
+      "cf_mo": 1176,
+      "roi_pct": 122.1
+    },
+    "grid_best_score": 6.036062580940378,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6675,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 230400,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.04,
+        "irr": 7.06,
+        "cf_mo": 1619
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.4,
+        "irr": 6.13,
+        "cf_mo": 1461
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.89,
+        "irr": 5.27,
+        "cf_mo": 1302
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.44,
+        "irr": 4.46,
+        "cf_mo": 1144
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.18,
+        "irr": 3.91,
+        "cf_mo": 1125
+      }
+    ]
+  }
+}

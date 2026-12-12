@@ -1,6 +1,6 @@
 # AFH feasibility: 4709 Stonegate Street SE, Lacey, WA 98503
 
-Run 2026-12-11 · Zillow · NWMLS #2592778 · https://www.zillow.com/homedetails/4709-Stonegate-St-SE-Lacey-WA-98503/82372236_zpid/
+Run 2026-12-12 · Zillow · NWMLS #2592778 · https://www.zillow.com/homedetails/4709-Stonegate-St-SE-Lacey-WA-98503/82372236_zpid/
 
 List price **$489,900** · 3 bd / 3 ba · 2084 sf · ? built · Thurston County · garage: yes
 

@@ -7,14 +7,14 @@
   "city": "Chehalis",
   "state": "WA",
   "zip": "98532",
-  "price": 440000,
+  "price": 435000,
   "status": "Active",
   "beds": 4,
   "baths": 2,
   "sqft": 1498,
   "lot_acres": 0.84,
   "on_market": "2026-11-19T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -5000,
   "hoa_monthly": null,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -29,7 +29,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 440000,
+        "value": 435000,
         "rule": "$450,000 - $550,000"
       },
       {

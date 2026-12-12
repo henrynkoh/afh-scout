@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98513",
+  "mls_id": "2521580",
+  "address": "9306 Northwood Dr SE, Olympia, WA 98513",
+  "street": "9306 Northwood Dr SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98513",
+  "price": 500000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2077,
+  "lot_acres": 0.34,
+  "on_market": "2026-05-15T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": 10,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.057788,
+  "lon": -122.744182,
+  "hero": "https://bpp.mlsgrid.com/images/NWM159265912/12362b69-8fad-46ea-ade3-e06453cc6404.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/9306-Northwood-Dr-SE%2C-Olympia%2C-WA-98513_rb/",
+  "slug": "9306-northwood-dr-se-olympia-wa-98513",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 500000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$10/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-12",
+    "best_score": 5.187818783334774,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $500,000, best tested rent $6,000/mo -> score 5.2/10, $1,392/mo cash flow, IRR 5.8%",
+    "asking_score": 5.187818783334774,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 500000,
+      "rent": 6000,
+      "score": 5.19,
+      "npv": 60811,
+      "irr": 5.8,
+      "cf_mo": 1392,
+      "roi_pct": 127.6
+    },
+    "grid_best_score": 6.430225924301663,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6425,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 225000,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.43,
+        "irr": 7.63,
+        "cf_mo": 1708
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.78,
+        "irr": 6.68,
+        "cf_mo": 1550
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.19,
+        "irr": 5.8,
+        "cf_mo": 1392
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.72,
+        "irr": 4.97,
+        "cf_mo": 1233
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.48,
+        "irr": 4.49,
+        "cf_mo": 1215
+      }
+    ]
+  }
+}

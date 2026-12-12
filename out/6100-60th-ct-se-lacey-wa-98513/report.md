@@ -1,6 +1,6 @@
 # AFH feasibility: 6100 60th Ct SE, Lacey, WA 98513
 
-Run 2026-12-11 · NWMLS · NWMLS #2597812 · 
+Run 2026-12-12 · NWMLS · NWMLS #2597812 · 
 
 List price **$493,000** · 3 bd / 2 ba · 1519 sf · ? built · ? County · garage: no / unknown
 
