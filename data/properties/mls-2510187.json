@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98516",
+  "mls_id": "2510187",
+  "address": "6717 Birdseye Ave NE, Lacey, WA 98516",
+  "street": "6717 Birdseye Ave NE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98516",
+  "price": 549950,
+  "status": "Active",
+  "beds": 5,
+  "baths": 4,
+  "sqft": 2633,
+  "lot_acres": 0.1,
+  "on_market": "2026-05-01T00:00:00.000Z",
+  "price_change": -29950,
+  "hoa_monthly": 45,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.068939,
+  "lon": -122.791259,
+  "hero": "https://bpp.mlsgrid.com/images/NWM158604182/648d2e0e-fe40-4293-8354-04d9480d17ed.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/6717-Birdseye-Ave-NE%2C-Lacey%2C-WA-98516_rb/",
+  "slug": "6717-birdseye-ave-ne-lacey-wa-98516",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 549950,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 5,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$45/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-13",
+    "best_score": 4.116464447089618,
+    "verdict": "PASS",
+    "best_case": "At asking $549,950, best tested rent $6,000/mo -> score 4.1/10, $1,040/mo cash flow, IRR 4.0%",
+    "asking_score": 4.116464447089618,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 549950,
+      "rent": 6000,
+      "score": 4.12,
+      "npv": 44736,
+      "irr": 4.01,
+      "cf_mo": 1040,
+      "roi_pct": 119.3
+    },
+    "grid_best_score": 6.27449123238473,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6850,
+    "max_price_at_top_rent": 440000,
+    "cash_needed": 238487,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.27,
+        "irr": 7.41,
+        "cf_mo": 1673
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.63,
+        "irr": 6.47,
+        "cf_mo": 1515
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.07,
+        "irr": 5.59,
+        "cf_mo": 1357
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.62,
+        "irr": 4.77,
+        "cf_mo": 1198
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.36,
+        "irr": 4.26,
+        "cf_mo": 1180
+      }
+    ]
+  }
+}

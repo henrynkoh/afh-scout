@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2573766",
+  "address": "4246 Maple St SE, Olympia, WA 98501",
+  "street": "4246 Maple St SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 470000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1752,
+  "lot_acres": 0.05,
+  "on_market": "2026-08-27T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": 79,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.008522,
+  "lon": -122.881383,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162333663/473973f5-6bf6-46a2-95c2-17d06905c4fd.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4246-Maple-St-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "4246-maple-st-se-olympia-wa-98501",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 470000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$79/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-13",
+    "best_score": 5.6146949501965695,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $470,000, best tested rent $6,000/mo -> score 5.6/10, $1,513/mo cash flow, IRR 6.4%",
+    "asking_score": 5.6146949501965695,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 470000,
+      "rent": 6000,
+      "score": 5.61,
+      "npv": 64748,
+      "irr": 6.44,
+      "cf_mo": 1513,
+      "roi_pct": 130.4
+    },
+    "grid_best_score": 6.124815612740566,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6275,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 216900,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.12,
+        "irr": 7.19,
+        "cf_mo": 1639
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.49,
+        "irr": 6.26,
+        "cf_mo": 1481
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.96,
+        "irr": 5.39,
+        "cf_mo": 1323
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.51,
+        "irr": 4.58,
+        "cf_mo": 1164
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.25,
+        "irr": 4.04,
+        "cf_mo": 1146
+      }
+    ]
+  }
+}

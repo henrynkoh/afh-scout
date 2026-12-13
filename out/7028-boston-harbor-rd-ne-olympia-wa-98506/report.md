@@ -1,6 +1,6 @@
 # AFH feasibility: 7028 Boston Harbor Rd NE, Olympia, WA 98506
 
-Run 2026-12-12 · NWMLS · NWMLS #2591712 · 
+Run 2026-12-13 · NWMLS · NWMLS #2591712 · 
 
 List price **$540,000** · 4 bd / 2 ba · 1790 sf · ? built · ? County · garage: no / unknown
 

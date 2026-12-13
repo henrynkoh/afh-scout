@@ -1,6 +1,6 @@
 # AFH feasibility: 9051 Viola St SE, Tumwater, WA 98501
 
-Run 2026-12-12 · NWMLS · NWMLS #2605245 · 
+Run 2026-12-13 · NWMLS · NWMLS #2605245 · 
 
 List price **$545,000** · 3 bd / 3 ba · 2124 sf · ? built · ? County · garage: no / unknown
 

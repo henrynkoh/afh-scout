@@ -1,6 +1,6 @@
 # AFH feasibility: 9237 Applegate Loop SW, Rochester, WA 98579
 
-Run 2026-12-12 · NWMLS · NWMLS #2573465 · 
+Run 2026-12-13 · NWMLS · NWMLS #2573465 · 
 
 List price **$550,000** · 3 bd / 2 ba · 2156 sf · ? built · ? County · garage: no / unknown
 

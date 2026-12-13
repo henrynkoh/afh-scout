@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98513",
+  "mls_id": "2584088",
+  "address": "265 Cremini Ct SE # 37, Lacey, WA 98513",
+  "street": "265 Cremini Ct SE # 37",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98513",
+  "price": 574995,
+  "status": "Active",
+  "beds": 5,
+  "baths": 3,
+  "sqft": 2335,
+  "lot_acres": 0.09,
+  "on_market": "2026-09-17T00:00:00.000Z",
+  "price_change": -15000,
+  "hoa_monthly": 97,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.047698,
+  "lon": -122.764143,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162943170/037d7876-b27e-487c-8eed-d7dc8afc165d.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/265-Cremini-Ct-SE-37%2C-Lacey%2C-WA-98513_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 574995,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 5,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$97/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

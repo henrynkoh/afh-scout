@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98513",
-  "price": 549990,
+  "price": 529990,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2090,
   "lot_acres": 0.09,
   "on_market": "2026-10-02T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": 5000,
   "hoa_monthly": 78,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.755689,
   "hero": "https://bpp.mlsgrid.com/images/NWM163263497/abe486d3-bac2-4102-b4c2-faa249dfa56e.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8718-62nd-Ct-SE%2C-Olympia%2C-WA-98513_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8718-62nd-Ct-SE%2C-Olympia%2C-WA-98513_rb/",
   "slug": "8718-62nd-ct-se-olympia-wa-98513",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 549990,
+        "value": 529990,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-12",
-    "best_score": 3.99979206199574,
+    "run_date": "2026-12-13",
+    "best_score": 4.411535008488097,
     "verdict": "PASS",
-    "best_case": "At asking $549,990, best tested rent $6,000/mo -> score 4.0/10, $1,007/mo cash flow, IRR 3.8%",
-    "asking_score": 3.99979206199574,
+    "best_case": "At asking $529,990, best tested rent $6,000/mo -> score 4.4/10, $1,134/mo cash flow, IRR 4.4%",
+    "asking_score": 4.411535008488097,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 549990,
+      "price": 529990,
       "rent": 6000,
-      "score": 4,
-      "npv": 42629,
-      "irr": 3.83,
-      "cf_mo": 1007,
-      "roi_pct": 118.4
+      "score": 4.41,
+      "npv": 48176,
+      "irr": 4.43,
+      "cf_mo": 1134,
+      "roi_pct": 121.2
     },
     "grid_best_score": 6.129195176064714,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6900,
+    "rent_needed_at_ask": 6750,
     "max_price_at_top_rent": 435000,
-    "cash_needed": 238497,
+    "cash_needed": 233097,
     "passing_combos": 0,
     "top": [
       {

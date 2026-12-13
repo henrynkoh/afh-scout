@@ -1,6 +1,6 @@
 # AFH feasibility: 122 Wind River Dr, Chehalis, WA 98532
 
-Run 2026-12-12 · NWMLS · NWMLS #2608858 · 
+Run 2026-12-13 · NWMLS · NWMLS #2608858 · 
 
 List price **$489,000** · 4 bd / 3 ba · 2143 sf · ? built · ? County · garage: no / unknown
 

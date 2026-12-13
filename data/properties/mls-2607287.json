@@ -1,0 +1,89 @@
+{
+  "source": "NWMLS",
+  "source_area": "98516",
+  "mls_id": "2607287",
+  "address": "4340 Edgewater Blvd NE, Lacey, WA 98516",
+  "street": "4340 Edgewater Blvd NE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98516",
+  "price": 429900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1728,
+  "lot_acres": 0.07,
+  "on_market": "2026-12-04T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 107,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.094748,
+  "lon": -122.77676,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164348870/7a8050e7-70b3-4e12-8e29-86bb14cb5285.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4340-Edgewater-Blvd-NE%2C-Lacey%2C-WA-98516_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 429900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$107/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

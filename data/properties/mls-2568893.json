@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98579",
+  "mls_id": "2568893",
+  "address": "19636 Denmark St SW, Rochester, WA 98579",
+  "street": "19636 Denmark St SW",
+  "city": "Rochester",
+  "state": "WA",
+  "zip": "98579",
+  "price": 569900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1942,
+  "lot_acres": 1.15,
+  "on_market": "2026-08-17T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.803022,
+  "lon": -123.065389,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162042163/c98ba1fb-f79c-48b1-9e52-106375c6eecd.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98579",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/19636-Denmark-St-SW%2C-Rochester%2C-WA-98579_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 569900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}
