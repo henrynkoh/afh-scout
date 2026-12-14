@@ -1,6 +1,6 @@
 # AFH feasibility: 6717 Birdseye Ave NE, Lacey, WA 98516
 
-Run 2026-12-13 · NWMLS · NWMLS #2510187 · 
+Run 2026-12-14 · NWMLS · NWMLS #2510187 · 
 
 List price **$549,950** · 5 bd / 4 ba · 2633 sf · ? built · ? County · garage: no / unknown
 

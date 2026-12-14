@@ -1,6 +1,6 @@
 # AFH feasibility: 713 Century Ct NE, Lacey, WA 98516
 
-Run 2026-12-13 · NWMLS · NWMLS #2607893 · 
+Run 2026-12-14 · NWMLS · NWMLS #2607893 · 
 
 List price **$499,900** · 3 bd / 2 ba · 1309 sf · ? built · ? County · garage: no / unknown
 

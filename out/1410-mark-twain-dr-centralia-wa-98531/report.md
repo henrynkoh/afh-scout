@@ -1,6 +1,6 @@
 # AFH feasibility: 1410 Mark Twain Dr, Centralia, WA 98531
 
-Run 2026-12-13 · NWMLS · NWMLS #2590821 · 
+Run 2026-12-14 · NWMLS · NWMLS #2590821 · 
 
 List price **$505,000** · 3 bd / 2 ba · 1440 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 9118 Lady Slipper Street SE, Tumwater, WA 98501
 
-Run 2026-12-13 · Zillow · NWMLS #2583214 · https://www.zillow.com/homedetails/9118-Lady-Slipper-St-SE-Tumwater-WA-98501/446189065_zpid/
+Run 2026-12-14 · Zillow · NWMLS #2583214 · https://www.zillow.com/homedetails/9118-Lady-Slipper-St-SE-Tumwater-WA-98501/446189065_zpid/
 
 List price **$544,900** · 4 bd / 3 ba · 2480 sf · ? built · Thurston County · garage: yes
 

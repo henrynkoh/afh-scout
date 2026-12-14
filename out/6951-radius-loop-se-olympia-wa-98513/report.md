@@ -1,6 +1,6 @@
 # AFH feasibility: 6951 Radius Loop SE, Olympia, WA 98513
 
-Run 2026-12-13 · NWMLS · NWMLS #2565678 · 
+Run 2026-12-14 · NWMLS · NWMLS #2565678 · 
 
 List price **$549,000** · 3 bd / 3 ba · 2202 sf · ? built · ? County · garage: no / unknown
 

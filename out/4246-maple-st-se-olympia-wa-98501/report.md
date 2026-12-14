@@ -1,6 +1,6 @@
 # AFH feasibility: 4246 Maple St SE, Olympia, WA 98501
 
-Run 2026-12-13 · NWMLS · NWMLS #2573766 · 
+Run 2026-12-14 · NWMLS · NWMLS #2573766 · 
 
 List price **$470,000** · 3 bd / 3 ba · 1752 sf · ? built · ? County · garage: no / unknown
 
