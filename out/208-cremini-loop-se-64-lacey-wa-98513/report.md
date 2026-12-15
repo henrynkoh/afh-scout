@@ -1,6 +1,6 @@
 # AFH feasibility: 208 Cremini Loop SE # 64, Lacey, WA 98513
 
-Run 2026-12-14 · NWMLS · NWMLS #2585050 · 
+Run 2026-12-15 · NWMLS · NWMLS #2585050 · 
 
 List price **$474,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
 

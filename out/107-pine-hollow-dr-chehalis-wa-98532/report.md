@@ -1,6 +1,6 @@
 # AFH feasibility: 107 Pine Hollow Dr, Chehalis, WA 98532
 
-Run 2026-12-14 · NWMLS · NWMLS #2556074 · 
+Run 2026-12-15 · NWMLS · NWMLS #2556074 · 
 
 List price **$499,990** · 4 bd / 3 ba · 2745 sf · ? built · ? County · garage: no / unknown
 

@@ -7,14 +7,14 @@
   "city": "Lacey",
   "state": "WA",
   "zip": "98516",
-  "price": 525000,
+  "price": 500000,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2502,
   "lot_acres": 0.09,
   "on_market": "2026-12-01T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -25000,
   "hoa_monthly": 77,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.750799,
   "hero": "https://bpp.mlsgrid.com/images/NWM164336467/c46a29d0-14aa-45cf-adac-c44da5b61e96.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8923-Corona-St-NE%2C-Lacey%2C-WA-98516_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8923-Corona-St-NE%2C-Lacey%2C-WA-98516_rb/",
   "slug": "8923-corona-st-ne-lacey-wa-98516",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 525000,
+        "value": 500000,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-14",
-    "best_score": 4.516464547343113,
+    "run_date": "2026-12-15",
+    "best_score": 4.965555574568029,
     "verdict": "PASS",
-    "best_case": "At asking $525,000, best tested rent $6,000/mo -> score 4.5/10, $1,166/mo cash flow, IRR 4.6%",
-    "asking_score": 4.516464547343113,
+    "best_case": "At asking $500,000, best tested rent $6,000/mo -> score 5.0/10, $1,325/mo cash flow, IRR 5.4%",
+    "asking_score": 4.965555574568029,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 525000,
+      "price": 500000,
       "rent": 6000,
-      "score": 4.52,
-      "npv": 49623,
-      "irr": 4.59,
-      "cf_mo": 1166,
-      "roi_pct": 122
+      "score": 4.97,
+      "npv": 56556,
+      "irr": 5.4,
+      "cf_mo": 1325,
+      "roi_pct": 125.7
     },
     "grid_best_score": 6.1335761133517375,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6700,
+    "rent_needed_at_ask": 6500,
     "max_price_at_top_rent": 435000,
-    "cash_needed": 231750,
+    "cash_needed": 225000,
     "passing_combos": 0,
     "top": [
       {

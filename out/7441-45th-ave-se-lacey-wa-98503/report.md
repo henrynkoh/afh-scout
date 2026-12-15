@@ -1,6 +1,6 @@
 # AFH feasibility: 7441 45th Ave SE, Lacey, WA 98503
 
-Run 2026-12-14 · NWMLS · NWMLS #2602295 · 
+Run 2026-12-15 · NWMLS · NWMLS #2602295 · 
 
 List price **$450,000** · 3 bd / 2 ba · 1456 sf · ? built · ? County · garage: no / unknown
 

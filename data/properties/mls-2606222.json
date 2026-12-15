@@ -7,14 +7,14 @@
   "city": "Tumwater",
   "state": "WA",
   "zip": "98512",
-  "price": 575000,
+  "price": 564900,
   "status": "Active",
   "beds": 3,
   "baths": 2,
   "sqft": 1717,
   "lot_acres": 0.1,
   "on_market": "2026-12-03T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -10100,
   "hoa_monthly": 60,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,14 +22,14 @@
   "lon": -122.946256,
   "hero": "https://bpp.mlsgrid.com/images/NWM164287797/b43d53a5-0bd2-437d-84fe-cbcfa4d6f488.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/7107-Country-Village-Dr-SW%2C-Tumwater%2C-WA-98512_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/7107-Country-Village-Dr-SW%2C-Tumwater%2C-WA-98512_rb/",
   "screen": {
     "pass": false,
     "checks": [
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 575000,
+        "value": 564900,
         "rule": "$450,000 - $550,000"
       },
       {

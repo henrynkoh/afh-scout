@@ -1,6 +1,6 @@
 # AFH feasibility: 18047 Prairie Pointe Ln SW, Rochester, WA 98579
 
-Run 2026-12-14 · NWMLS · NWMLS #2608209 · 
+Run 2026-12-15 · NWMLS · NWMLS #2608209 · 
 
 List price **$470,000** · 3 bd / 2 ba · 1486 sf · ? built · ? County · garage: no / unknown
 

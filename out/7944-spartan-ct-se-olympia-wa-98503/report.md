@@ -1,6 +1,6 @@
 # AFH feasibility: 7944 Spartan Ct SE, Olympia, WA 98503
 
-Run 2026-12-14 · NWMLS · NWMLS #2576540 · 
+Run 2026-12-15 · NWMLS · NWMLS #2576540 · 
 
 List price **$495,000** · 3 bd / 3 ba · 1954 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 5705 57th Avenue SE, Lacey, WA 98503
 
-Run 2026-12-14 · Zillow · NWMLS #2554752 · https://www.zillow.com/homedetails/5705-SE-57th-Ave-Lacey-WA-98503/49385563_zpid/
+Run 2026-12-15 · Zillow · NWMLS #2554752 · https://www.zillow.com/homedetails/5705-SE-57th-Ave-Lacey-WA-98503/49385563_zpid/
 
 List price **$474,900** · 3 bd / 2 ba · 1366 sf · ? built · Thurston County · garage: yes
 

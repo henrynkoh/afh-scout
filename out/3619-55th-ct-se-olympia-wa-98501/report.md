@@ -1,6 +1,6 @@
 # AFH feasibility: 3619 55th Ct SE, Olympia, WA 98501
 
-Run 2026-12-14 · NWMLS · NWMLS #2586059 · 
+Run 2026-12-15 · NWMLS · NWMLS #2586059 · 
 
 List price **$519,000** · 4 bd / 3 ba · 2081 sf · ? built · ? County · garage: no / unknown
 

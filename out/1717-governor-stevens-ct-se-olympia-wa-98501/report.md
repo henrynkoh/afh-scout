@@ -1,6 +1,6 @@
 # AFH feasibility: 1717 Governor Stevens Ct SE, Olympia, WA 98501
 
-Run 2026-12-14 · NWMLS · NWMLS #2553163 · 
+Run 2026-12-15 · NWMLS · NWMLS #2553163 · 
 
 List price **$464,900** · 4 bd / 3 ba · 2011 sf · ? built · ? County · garage: no / unknown
 

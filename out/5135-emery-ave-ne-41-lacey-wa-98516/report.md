@@ -1,6 +1,6 @@
 # AFH feasibility: 5135 Emery Ave NE # 41, Lacey, WA 98516
 
-Run 2026-12-14 · NWMLS · NWMLS #2607539 · 
+Run 2026-12-15 · NWMLS · NWMLS #2607539 · 
 
 List price **$479,995** · 3 bd / 3 ba · 1395 sf · ? built · ? County · garage: no / unknown
 

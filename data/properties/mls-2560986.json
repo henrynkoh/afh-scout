@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2560986",
+  "address": "6717 Northill Dr SW, Olympia, WA 98512",
+  "street": "6717 Northill Dr SW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98512",
+  "price": 499900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2301,
+  "lot_acres": 0.91,
+  "on_market": "2026-07-28T00:00:00.000Z",
+  "price_change": -40000,
+  "hoa_monthly": 15.833333333333334,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.987538,
+  "lon": -123.027844,
+  "hero": "https://bpp.mlsgrid.com/images/NWM161580010/6536e032-455c-4f93-98c3-53c609314c42.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/6717-Northill-Dr-SW%2C-Olympia%2C-WA-98512_rb/",
+  "slug": "6717-northill-dr-sw-olympia-wa-98512",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 499900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$15.833333333333334/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-15",
+    "best_score": 5.1702690526074315,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $499,900, best tested rent $6,000/mo -> score 5.2/10, $1,387/mo cash flow, IRR 5.8%",
+    "asking_score": 5.1702690526074315,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 499900,
+      "rent": 6000,
+      "score": 5.17,
+      "npv": 60469,
+      "irr": 5.77,
+      "cf_mo": 1387,
+      "roi_pct": 127.4
+    },
+    "grid_best_score": 6.4041535143433785,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6425,
+    "max_price_at_top_rent": 445000,
+    "cash_needed": 224973,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.4,
+        "irr": 7.59,
+        "cf_mo": 1702
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.75,
+        "irr": 6.64,
+        "cf_mo": 1544
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.17,
+        "irr": 5.76,
+        "cf_mo": 1386
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.71,
+        "irr": 4.94,
+        "cf_mo": 1228
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.46,
+        "irr": 4.45,
+        "cf_mo": 1209
+      }
+    ]
+  }
+}
