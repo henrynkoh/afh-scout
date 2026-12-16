@@ -1,6 +1,6 @@
 # AFH feasibility: 3845 Boston Harbor Rd NE, Olympia, WA 98506
 
-Run 2026-12-15 · NWMLS · NWMLS #2548117 · 
+Run 2026-12-16 · NWMLS · NWMLS #2548117 · 
 
 List price **$469,000** · 3 bd / 2 ba · 1767 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 847 95th Ln SE, Olympia, WA 98501
 
-Run 2026-12-15 · NWMLS · NWMLS #2609064 · 
+Run 2026-12-16 · NWMLS · NWMLS #2609064 · 
 
 List price **$530,000** · 3 bd / 2 ba · 1641 sf · ? built · ? County · garage: no / unknown
 

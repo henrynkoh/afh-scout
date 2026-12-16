@@ -1,6 +1,6 @@
 # AFH feasibility: 7704 Loon Ct SE, Olympia, WA 98513
 
-Run 2026-12-15 · NWMLS · NWMLS #2607959 · 
+Run 2026-12-16 · NWMLS · NWMLS #2607959 · 
 
 List price **$465,000** · 3 bd / 2 ba · 1414 sf · ? built · ? County · garage: no / unknown
 

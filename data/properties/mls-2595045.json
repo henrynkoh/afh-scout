@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2595045",
+  "address": "1632 Carpenter Ct SE, Lacey, WA 98503",
+  "street": "1632 Carpenter Ct SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 429900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1324,
+  "lot_acres": 0.17,
+  "on_market": "2026-10-30T00:00:00.000Z",
+  "price_change": -5090,
+  "hoa_monthly": 2.0833333333333335,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.031534,
+  "lon": -122.799426,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163610254/4e526287-c583-4358-8caf-e970ba258bce.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/1632-Carpenter-Ct-SE%2C-Lacey%2C-WA-98503_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 429900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$2.0833333333333335/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

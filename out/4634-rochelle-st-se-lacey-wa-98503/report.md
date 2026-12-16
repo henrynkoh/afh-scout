@@ -1,6 +1,6 @@
 # AFH feasibility: 4634 Rochelle St SE, Lacey, WA 98503
 
-Run 2026-12-15 · NWMLS · NWMLS #2580597 · 
+Run 2026-12-16 · NWMLS · NWMLS #2580597 · 
 
 List price **$525,000** · 3 bd / 3 ba · 2010 sf · ? built · ? County · garage: no / unknown
 

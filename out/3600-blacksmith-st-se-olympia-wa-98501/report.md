@@ -1,19 +1,19 @@
 # AFH feasibility: 3600 Blacksmith St SE, Olympia, WA 98501
 
-Run 2026-12-15 · NWMLS · NWMLS #2587085 · 
+Run 2026-12-16 · NWMLS · NWMLS #2587085 · 
 
-List price **$529,000** · 3 bd / 2 ba · 1908 sf · ? built · ? County · garage: no / unknown
+List price **$525,000** · 3 bd / 2 ba · 1908 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $529,000 |
+| Purchase price | $525,000 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $619,000 |
-| Cash needed at 25% down + closing | $232,830 |
+| All-in basis | $615,000 |
+| Cash needed at 25% down + closing | $231,750 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$529,000** · 3 bd / 2 ba · 1908 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 529000 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 525000 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 3 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $529,000 | $6,000/mo | $1,181 | $51,023 | 4.7% | >5 years (equity returns at exit) | 122% | **4.6** | PASS |
+| $525,000 | $6,000/mo | $1,206 | $52,132 | 4.8% | >5 years (equity returns at exit) | 123% | **4.6** | PASS |
 
-Thresholds: **$6,675/mo rent required at asking** · **$445,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,650/mo rent required at asking** · **$445,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,675/mo rent required at asking** · **$445,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.3/10 (CONDITIONAL).
-- At the asking price of $529,000 the lease must be $6,675/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $525,000 the lease must be $6,650/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $445,000 or lower. That is the offer number, not the asking price.
-- A cut of $84,000 is worth $532/mo of cash flow and 3.0 points of IRR versus the asking price.
+- A cut of $80,000 is worth $507/mo of cash flow and 2.8 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

@@ -1,6 +1,6 @@
 # AFH feasibility: 8645 62nd Avenue SE, Olympia, WA 98513
 
-Run 2026-12-15 · NWMLS · NWMLS #2582958 · 
+Run 2026-12-16 · NWMLS · NWMLS #2582958 · 
 
 List price **$519,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
 

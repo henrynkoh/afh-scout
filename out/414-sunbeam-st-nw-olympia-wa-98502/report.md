@@ -1,6 +1,6 @@
 # AFH feasibility: 414 Sunbeam St NW, Olympia, WA 98502
 
-Run 2026-12-15 · NWMLS · NWMLS #2521397 · 
+Run 2026-12-16 · NWMLS · NWMLS #2521397 · 
 
 List price **$499,950** · 3 bd / 3 ba · 2070 sf · ? built · ? County · garage: no / unknown
 

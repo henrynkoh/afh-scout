@@ -7,14 +7,14 @@
   "city": "Chehalis",
   "state": "WA",
   "zip": "98532",
-  "price": 484990,
+  "price": 493490,
   "status": "Active",
   "beds": 3,
   "baths": 3,
   "sqft": 2155,
   "lot_acres": 0.11,
   "on_market": "2026-10-15T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": 8500,
   "hoa_monthly": 75,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.902618,
   "hero": "https://bpp.mlsgrid.com/images/NWM163593425/ebe023cc-a465-42ce-bd9b-ddce43522e92.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98532",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/116-Pine-Hollow-Dr%2C-Chehalis%2C-WA-98532_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/116-Pine-Hollow-Dr%2C-Chehalis%2C-WA-98532_rb/",
   "slug": "116-pine-hollow-dr-chehalis-wa-98532",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 484990,
+        "value": 493490,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-15",
-    "best_score": 5.264718848948598,
+    "run_date": "2026-12-16",
+    "best_score": 5.096827958891111,
     "verdict": "MARGINAL",
-    "best_case": "At asking $484,990, best tested rent $6,000/mo -> score 5.3/10, $1,422/mo cash flow, IRR 5.9%",
-    "asking_score": 5.264718848948598,
+    "best_case": "At asking $493,490, best tested rent $6,000/mo -> score 5.1/10, $1,368/mo cash flow, IRR 5.6%",
+    "asking_score": 5.096827958891111,
     "asking_verdict": "MARGINAL",
     "asking_case": {
-      "price": 484990,
+      "price": 493490,
       "rent": 6000,
-      "score": 5.26,
-      "npv": 60845,
-      "irr": 5.93,
-      "cf_mo": 1422,
-      "roi_pct": 128.1
+      "score": 5.1,
+      "npv": 58488,
+      "irr": 5.63,
+      "cf_mo": 1368,
+      "roi_pct": 126.8
     },
     "grid_best_score": 6.1423421096130975,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6375,
+    "rent_needed_at_ask": 6450,
     "max_price_at_top_rent": 435000,
-    "cash_needed": 220947,
+    "cash_needed": 223242,
     "passing_combos": 0,
     "top": [
       {

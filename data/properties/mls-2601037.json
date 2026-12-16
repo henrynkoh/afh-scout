@@ -7,7 +7,7 @@
   "city": "Centralia",
   "state": "WA",
   "zip": "98531",
-  "price": 464999,
+  "price": 454999,
   "status": "Active",
   "beds": 3,
   "baths": 3,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 464999,
+        "value": 454999,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-15",
-    "best_score": 6.070081615568126,
-    "verdict": "MARGINAL",
-    "best_case": "At asking $464,999, best tested rent $6,000/mo -> score 6.1/10, $1,623/mo cash flow, IRR 7.1%",
-    "asking_score": 6.070081615568126,
-    "asking_verdict": "MARGINAL",
+    "run_date": "2026-12-16",
+    "best_score": 6.3366815301380175,
+    "verdict": "CONDITIONAL",
+    "best_case": "At asking $454,999, best tested rent $6,000/mo -> score 6.3/10, $1,687/mo cash flow, IRR 7.5%",
+    "asking_score": 6.3366815301380175,
+    "asking_verdict": "CONDITIONAL",
     "asking_case": {
-      "price": 464999,
+      "price": 454999,
       "rent": 6000,
-      "score": 6.07,
-      "npv": 71153,
-      "irr": 7.11,
-      "cf_mo": 1623,
-      "roi_pct": 133.6
+      "score": 6.34,
+      "npv": 73926,
+      "irr": 7.5,
+      "cf_mo": 1687,
+      "roi_pct": 135.3
     },
     "grid_best_score": 6.475029954689725,
     "grid_best_verdict": "CONDITIONAL",
-    "rent_needed_at_ask": 6125,
+    "rent_needed_at_ask": 6050,
     "max_price_at_top_rent": 450000,
-    "cash_needed": 215550,
+    "cash_needed": 212850,
     "passing_combos": 0,
     "top": [
       {

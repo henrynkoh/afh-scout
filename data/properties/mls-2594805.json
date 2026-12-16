@@ -7,14 +7,14 @@
   "city": "Chehalis",
   "state": "WA",
   "zip": "98532",
-  "price": 534990,
+  "price": 543490,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2745,
   "lot_acres": 0.11,
   "on_market": "2026-10-15T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": 8500,
   "hoa_monthly": 75,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 534990,
+        "value": 543490,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-15",
-    "best_score": 4.3212491392612575,
+    "run_date": "2026-12-16",
+    "best_score": 4.143479322855837,
     "verdict": "PASS",
-    "best_case": "At asking $534,990, best tested rent $6,000/mo -> score 4.3/10, $1,105/mo cash flow, IRR 4.3%",
-    "asking_score": 4.3212491392612575,
+    "best_case": "At asking $543,490, best tested rent $6,000/mo -> score 4.1/10, $1,051/mo cash flow, IRR 4.0%",
+    "asking_score": 4.143479322855837,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 534990,
+      "price": 543490,
       "rent": 6000,
-      "score": 4.32,
-      "npv": 46980,
-      "irr": 4.29,
-      "cf_mo": 1105,
-      "roi_pct": 120.6
+      "score": 4.14,
+      "npv": 44622,
+      "irr": 4.04,
+      "cf_mo": 1051,
+      "roi_pct": 119.4
     },
     "grid_best_score": 6.1423421096130975,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6775,
+    "rent_needed_at_ask": 6850,
     "max_price_at_top_rent": 435000,
-    "cash_needed": 234447,
+    "cash_needed": 236742,
     "passing_combos": 0,
     "top": [
       {
