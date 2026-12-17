@@ -1,6 +1,6 @@
 # AFH feasibility: 8446 169th Ln SW, Rochester, WA 98579
 
-Run 2026-12-16 · NWMLS · NWMLS #2592531 · 
+Run 2026-12-17 · NWMLS · NWMLS #2592531 · 
 
 List price **$549,900** · 3 bd / 3 ba · 1923 sf · ? built · ? County · garage: no / unknown
 

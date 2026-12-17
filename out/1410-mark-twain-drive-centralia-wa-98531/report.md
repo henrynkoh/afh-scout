@@ -1,6 +1,6 @@
 # AFH feasibility: 1410 Mark Twain Drive, Centralia, WA 98531
 
-Run 2026-12-16 · Zillow · NWMLS #2590821 · https://www.zillow.com/homedetails/1410-Mark-Twain-Dr-Centralia-WA-98531/89018133_zpid/
+Run 2026-12-17 · Zillow · NWMLS #2590821 · https://www.zillow.com/homedetails/1410-Mark-Twain-Dr-Centralia-WA-98531/89018133_zpid/
 
 List price **$525,000** · 3 bd / 2 ba · 1440 sf · ? built · Lewis County · garage: yes
 

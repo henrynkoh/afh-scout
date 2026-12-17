@@ -1,6 +1,6 @@
 # AFH feasibility: 2248 Lakemoor Dr SW, Olympia, WA 98512
 
-Run 2026-12-16 · NWMLS · NWMLS #2592566 · 
+Run 2026-12-17 · NWMLS · NWMLS #2592566 · 
 
 List price **$534,000** · 4 bd / 3 ba · 2208 sf · ? built · ? County · garage: no / unknown
 

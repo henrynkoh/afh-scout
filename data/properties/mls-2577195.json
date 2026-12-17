@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98513",
-  "price": 545000,
+  "price": 527000,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2000,
   "lot_acres": 0.14,
   "on_market": "2026-09-12T00:00:00.000Z",
-  "price_change": -15000,
+  "price_change": -12900,
   "hoa_monthly": 40,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.761135,
   "hero": "https://bpp.mlsgrid.com/images/NWM162534028/c4bd8481-c38f-4abe-a826-e3715bc6b714.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8328-49th-Loop-SE%2C-Olympia%2C-WA-98513_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8328-49th-Loop-SE%2C-Olympia%2C-WA-98513_rb/",
   "slug": "8328-49th-loop-se-olympia-wa-98513",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 545000,
+        "value": 527000,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-16",
-    "best_score": 4.237634110941911,
+    "run_date": "2026-12-17",
+    "best_score": 4.596116651504066,
     "verdict": "PASS",
-    "best_case": "At asking $545,000, best tested rent $6,000/mo -> score 4.2/10, $1,077/mo cash flow, IRR 4.2%",
-    "asking_score": 4.237634110941911,
+    "best_case": "At asking $527,000, best tested rent $6,000/mo -> score 4.6/10, $1,191/mo cash flow, IRR 4.7%",
+    "asking_score": 4.596116651504066,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 545000,
+      "price": 527000,
       "rent": 6000,
-      "score": 4.24,
-      "npv": 46427,
-      "irr": 4.19,
-      "cf_mo": 1077,
-      "roi_pct": 120.1
+      "score": 4.6,
+      "npv": 51418,
+      "irr": 4.74,
+      "cf_mo": 1191,
+      "roi_pct": 122.7
     },
     "grid_best_score": 6.296636189346015,
     "grid_best_verdict": "CONDITIONAL",
-    "rent_needed_at_ask": 6800,
+    "rent_needed_at_ask": 6675,
     "max_price_at_top_rent": 445000,
-    "cash_needed": 237150,
+    "cash_needed": 232290,
     "passing_combos": 0,
     "top": [
       {

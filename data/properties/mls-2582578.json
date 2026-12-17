@@ -1,0 +1,148 @@
+{
+  "source": "NWMLS",
+  "source_area": "98501",
+  "mls_id": "2582578",
+  "address": "3245 57th Ave SE, Olympia, WA 98501",
+  "street": "3245 57th Ave SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98501",
+  "price": 485000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2031,
+  "lot_acres": 0.1,
+  "on_market": "2026-09-17T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": 125,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.996449,
+  "lon": -122.85079,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162852794/994f7198-fd00-449a-aacf-f3eac60233f5.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3245-57th-Ave-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "3245-57th-ave-se-olympia-wa-98501",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 485000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$125/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-17",
+    "best_score": 5.093980760071831,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $485,000, best tested rent $6,000/mo -> score 5.1/10, $1,372/mo cash flow, IRR 5.6%",
+    "asking_score": 5.093980760071831,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 485000,
+      "rent": 6000,
+      "score": 5.09,
+      "npv": 57667,
+      "irr": 5.62,
+      "cf_mo": 1372,
+      "roi_pct": 126.7
+    },
+    "grid_best_score": 5.924841926198374,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6450,
+    "max_price_at_top_rent": 430000,
+    "cash_needed": 220950,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 5.92,
+        "irr": 6.9,
+        "cf_mo": 1593
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.29,
+        "irr": 5.98,
+        "cf_mo": 1435
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.81,
+        "irr": 5.12,
+        "cf_mo": 1277
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.35,
+        "irr": 4.32,
+        "cf_mo": 1118
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.09,
+        "irr": 3.75,
+        "cf_mo": 1100
+      }
+    ]
+  }
+}

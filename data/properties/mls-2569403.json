@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2569403",
+  "address": "8609 Lake Forest Dr SE, Lacey, WA 98503",
+  "street": "8609 Lake Forest Dr SE",
+  "city": "Lacey",
+  "state": "WA",
+  "zip": "98503",
+  "price": 450000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1528,
+  "lot_acres": 0.22,
+  "on_market": "2026-07-15T00:00:00.000Z",
+  "price_change": -19000,
+  "hoa_monthly": 25,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.014206,
+  "lon": -122.756428,
+  "hero": "https://bpp.mlsgrid.com/images/NWM162078757/f8a657f6-afac-44a9-b85c-ae9448b5355b.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8609-Lake-Forest-Dr-SE%2C-Lacey%2C-WA-98503_rb/",
+  "slug": "8609-lake-forest-dr-se-lacey-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 450000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$25/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-17",
+    "best_score": 6.3632768137365865,
+    "verdict": "CONDITIONAL",
+    "best_case": "At asking $450,000, best tested rent $6,000/mo -> score 6.4/10, $1,693/mo cash flow, IRR 7.5%",
+    "asking_score": 6.3632768137365865,
+    "asking_verdict": "CONDITIONAL",
+    "asking_case": {
+      "price": 450000,
+      "rent": 6000,
+      "score": 6.36,
+      "npv": 73725,
+      "irr": 7.54,
+      "cf_mo": 1693,
+      "roi_pct": 135.4
+    },
+    "grid_best_score": 6.3632768137365865,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6050,
+    "max_price_at_top_rent": 445000,
+    "cash_needed": 211500,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.36,
+        "irr": 7.54,
+        "cf_mo": 1693
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.71,
+        "irr": 6.59,
+        "cf_mo": 1535
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.14,
+        "irr": 5.71,
+        "cf_mo": 1377
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.68,
+        "irr": 4.89,
+        "cf_mo": 1218
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.43,
+        "irr": 4.39,
+        "cf_mo": 1200
+      }
+    ]
+  }
+}

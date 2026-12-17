@@ -1,19 +1,19 @@
 # AFH feasibility: 8328 49th Loop SE, Olympia, WA 98513
 
-Run 2026-12-16 · NWMLS · NWMLS #2577195 · 
+Run 2026-12-17 · NWMLS · NWMLS #2577195 · 
 
-List price **$545,000** · 4 bd / 3 ba · 2000 sf · ? built · ? County · garage: no / unknown
+List price **$527,000** · 4 bd / 3 ba · 2000 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $545,000 |
+| Purchase price | $527,000 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $635,000 |
-| Cash needed at 25% down + closing | $237,150 |
+| All-in basis | $617,000 |
+| Cash needed at 25% down + closing | $232,290 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$545,000** · 4 bd / 3 ba · 2000 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 545000 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 527000 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 4 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $545,000 | $6,000/mo | $1,077 | $46,427 | 4.2% | >5 years (equity returns at exit) | 120% | **4.2** | PASS |
+| $527,000 | $6,000/mo | $1,191 | $51,418 | 4.7% | >5 years (equity returns at exit) | 123% | **4.6** | PASS |
 
-Thresholds: **$6,800/mo rent required at asking** · **$445,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,675/mo rent required at asking** · **$445,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,800/mo rent required at asking** · **$445,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.3/10 (CONDITIONAL).
-- At the asking price of $545,000 the lease must be $6,800/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $527,000 the lease must be $6,675/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $445,000 or lower. That is the offer number, not the asking price.
-- A cut of $100,000 is worth $633/mo of cash flow and 3.5 points of IRR versus the asking price.
+- A cut of $82,000 is worth $519/mo of cash flow and 2.9 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

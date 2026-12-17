@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2608577",
+  "address": "3006 Woodland Ct SW, Tumwater, WA 98512",
+  "street": "3006 Woodland Ct SW",
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": "98512",
+  "price": 552900,
+  "status": "Active",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1691,
+  "lot_acres": 0.28,
+  "on_market": "2026-12-17T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 8.5,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.017904,
+  "lon": -122.926561,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164424703/49d7faf8-463c-41f7-b0ea-4bb7f689a0a1.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3006-Woodland-Ct-SW%2C-Tumwater%2C-WA-98512_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 552900,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$8.5/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

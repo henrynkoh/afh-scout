@@ -1,6 +1,6 @@
 # AFH feasibility: 803 G St, Centralia, WA 98531
 
-Run 2026-12-16 · NWMLS · NWMLS #2535724 · 
+Run 2026-12-17 · NWMLS · NWMLS #2535724 · 
 
 List price **$530,000** · 4 bd / 2 ba · 1832 sf · ? built · ? County · garage: no / unknown
 

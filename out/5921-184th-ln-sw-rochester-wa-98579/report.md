@@ -1,6 +1,6 @@
 # AFH feasibility: 5921 184th Ln SW, Rochester, WA 98579
 
-Run 2026-12-16 · NWMLS · NWMLS #2553694 · 
+Run 2026-12-17 · NWMLS · NWMLS #2553694 · 
 
 List price **$485,000** · 3 bd / 2 ba · 1502 sf · ? built · ? County · garage: no / unknown
 

@@ -1,19 +1,19 @@
 # AFH feasibility: 8319 Ostrom Ave SE # 104, Lacey, WA 98513
 
-Run 2026-12-16 · NWMLS · NWMLS #2596849 · 
+Run 2026-12-17 · NWMLS · NWMLS #2596849 · 
 
-List price **$479,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
+List price **$469,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $479,995 |
+| Purchase price | $469,995 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $569,995 |
-| Cash needed at 25% down + closing | $219,599 |
+| All-in basis | $559,995 |
+| Cash needed at 25% down + closing | $216,899 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$479,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 479995 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 469995 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 3 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $479,995 | $6,000/mo | $1,431 | $60,833 | 6.0% | >5 years (equity returns at exit) | 128% | **5.3** | MARGINAL |
+| $469,995 | $6,000/mo | $1,495 | $63,607 | 6.3% | >5 years (equity returns at exit) | 130% | **5.5** | MARGINAL |
 
-Thresholds: **$6,375/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,300/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,375/mo rent required at asking** · **$435,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.0/10 (MARGINAL).
-- At the asking price of $479,995 the lease must be $6,375/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $469,995 the lease must be $6,300/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $435,000 or lower. That is the offer number, not the asking price.
-- A cut of $44,995 is worth $285/mo of cash flow and 1.7 points of IRR versus the asking price.
+- A cut of $34,995 is worth $222/mo of cash flow and 1.3 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

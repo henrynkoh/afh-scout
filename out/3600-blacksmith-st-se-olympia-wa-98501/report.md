@@ -1,6 +1,6 @@
 # AFH feasibility: 3600 Blacksmith St SE, Olympia, WA 98501
 
-Run 2026-12-16 · NWMLS · NWMLS #2587085 · 
+Run 2026-12-17 · NWMLS · NWMLS #2587085 · 
 
 List price **$525,000** · 3 bd / 2 ba · 1908 sf · ? built · ? County · garage: no / unknown
 

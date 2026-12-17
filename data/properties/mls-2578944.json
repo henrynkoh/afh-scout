@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98501",
-  "price": 485000,
+  "price": 465000,
   "status": "Active",
   "beds": 3,
   "baths": 2,
   "sqft": 1547,
   "lot_acres": 0.27,
   "on_market": "2026-09-24T00:00:00.000Z",
-  "price_change": -5000,
+  "price_change": -20000,
   "hoa_monthly": null,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.86645,
   "hero": "https://bpp.mlsgrid.com/images/NWM162631916/04733b00-94de-4f5c-bbf7-8e6b5864c521.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/4048-Debbie-Ct-SE%2C-Olympia%2C-WA-98501_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/4048-Debbie-Ct-SE%2C-Olympia%2C-WA-98501_rb/",
   "slug": "4048-debbie-ct-se-olympia-wa-98501",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 485000,
+        "value": 465000,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-16",
-    "best_score": 5.573628649171085,
+    "run_date": "2026-12-17",
+    "best_score": 6.070055611837617,
     "verdict": "MARGINAL",
-    "best_case": "At asking $485,000, best tested rent $6,000/mo -> score 5.6/10, $1,497/mo cash flow, IRR 6.4%",
-    "asking_score": 5.573628649171085,
+    "best_case": "At asking $465,000, best tested rent $6,000/mo -> score 6.1/10, $1,623/mo cash flow, IRR 7.1%",
+    "asking_score": 6.070055611837617,
     "asking_verdict": "MARGINAL",
     "asking_case": {
-      "price": 485000,
+      "price": 465000,
       "rent": 6000,
-      "score": 5.57,
-      "npv": 65606,
-      "irr": 6.38,
-      "cf_mo": 1497,
-      "roi_pct": 130.3
+      "score": 6.07,
+      "npv": 71153,
+      "irr": 7.11,
+      "cf_mo": 1623,
+      "roi_pct": 133.6
     },
     "grid_best_score": 6.475029954689725,
     "grid_best_verdict": "CONDITIONAL",
-    "rent_needed_at_ask": 6275,
+    "rent_needed_at_ask": 6125,
     "max_price_at_top_rent": 450000,
-    "cash_needed": 220950,
+    "cash_needed": 215550,
     "passing_combos": 0,
     "top": [
       {

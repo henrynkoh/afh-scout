@@ -1,6 +1,6 @@
 # AFH feasibility: 8923 Corona St NE, Lacey, WA 98516
 
-Run 2026-12-16 · NWMLS · NWMLS #2607066 · 
+Run 2026-12-17 · NWMLS · NWMLS #2607066 · 
 
 List price **$500,000** · 4 bd / 3 ba · 2502 sf · ? built · ? County · garage: no / unknown
 

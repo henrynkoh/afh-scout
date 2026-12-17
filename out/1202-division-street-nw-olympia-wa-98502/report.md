@@ -1,6 +1,6 @@
 # AFH feasibility: 1202 Division Street NW, Olympia, WA 98502
 
-Run 2026-12-16 · Zillow · NWMLS #2597126 · https://www.zillow.com/homedetails/1202-Division-St-NW-Olympia-WA-98502/71000388_zpid/
+Run 2026-12-17 · Zillow · NWMLS #2597126 · https://www.zillow.com/homedetails/1202-Division-St-NW-Olympia-WA-98502/71000388_zpid/
 
 List price **$549,900** · 3 bd / 3 ba · 1876 sf · ? built · Thurston County · garage: yes
 
