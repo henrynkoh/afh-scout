@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98516",
+  "mls_id": "2610011",
+  "address": "9623 Amanda Dr NE, Olympia, WA 98516",
+  "street": "9623 Amanda Dr NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98516",
+  "price": 575000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 3,
+  "sqft": 2051,
+  "lot_acres": 0.29,
+  "on_market": "2026-12-17T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 30,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.063288,
+  "lon": -122.734892,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164511489/f76503be-eede-43b9-a917-661323c03dad.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/9623-Amanda-Dr-NE%2C-Olympia%2C-WA-98516_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 575000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$30/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

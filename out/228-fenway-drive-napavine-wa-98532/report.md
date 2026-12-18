@@ -1,6 +1,6 @@
 # AFH feasibility: 228 Fenway Drive, Napavine, WA 98532
 
-Run 2026-12-17 · Zillow · NWMLS #2593105 · https://www.zillow.com/homedetails/228-Fenway-Dr-Napavine-WA-98532/92400334_zpid/
+Run 2026-12-18 · Zillow · NWMLS #2593105 · https://www.zillow.com/homedetails/228-Fenway-Dr-Napavine-WA-98532/92400334_zpid/
 
 List price **$475,000** · 3 bd / 3 ba · 1898 sf · ? built · Lewis County · garage: yes
 

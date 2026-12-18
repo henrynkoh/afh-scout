@@ -1,6 +1,6 @@
 # AFH feasibility: 5104 41st Avenue SE, Lacey, WA 98503
 
-Run 2026-12-17 · Zillow · NWMLS #2571409 · https://www.zillow.com/homedetails/5104-41st-Ave-SE-Lacey-WA-98503/49420689_zpid/
+Run 2026-12-18 · Zillow · NWMLS #2571409 · https://www.zillow.com/homedetails/5104-41st-Ave-SE-Lacey-WA-98503/49420689_zpid/
 
 List price **$539,900** · 4 bd / 3 ba · 2312 sf · ? built · Thurston County · garage: yes
 

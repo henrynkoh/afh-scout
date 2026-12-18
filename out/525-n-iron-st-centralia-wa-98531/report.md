@@ -1,6 +1,6 @@
 # AFH feasibility: 525 N Iron St, Centralia, WA 98531
 
-Run 2026-12-17 · NWMLS · NWMLS #2585571 · 
+Run 2026-12-18 · NWMLS · NWMLS #2585571 · 
 
 List price **$529,000** · 3 bd / 3 ba · 2320 sf · ? built · ? County · garage: no / unknown
 

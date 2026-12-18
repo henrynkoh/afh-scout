@@ -1,6 +1,6 @@
 # AFH feasibility: 8513 Rhondo Ct SW, Olympia, WA 98512
 
-Run 2026-12-17 · NWMLS · NWMLS #2605684 · 
+Run 2026-12-18 · NWMLS · NWMLS #2605684 · 
 
 List price **$500,000** · 4 bd / 2 ba · 1406 sf · ? built · ? County · garage: no / unknown
 

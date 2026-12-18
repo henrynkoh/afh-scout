@@ -1,6 +1,6 @@
 # AFH feasibility: 1718 Diamond Rd SE, Lacey, WA 98503
 
-Run 2026-12-17 · NWMLS · NWMLS #2608955 · 
+Run 2026-12-18 · NWMLS · NWMLS #2608955 · 
 
 List price **$500,000** · 3 bd / 3 ba · 1748 sf · ? built · ? County · garage: no / unknown
 

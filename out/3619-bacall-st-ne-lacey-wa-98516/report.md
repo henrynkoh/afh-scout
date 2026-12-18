@@ -1,6 +1,6 @@
 # AFH feasibility: 3619 Bacall St NE, Lacey, WA 98516
 
-Run 2026-12-17 · NWMLS · NWMLS #2600448 · 
+Run 2026-12-18 · NWMLS · NWMLS #2600448 · 
 
 List price **$525,000** · 3 bd / 3 ba · 2060 sf · ? built · ? County · garage: no / unknown
 
