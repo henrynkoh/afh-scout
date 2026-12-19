@@ -1,6 +1,6 @@
 # AFH feasibility: 8028 Andover Ln SE, Tumwater, WA 98501
 
-Run 2026-12-18 · NWMLS · NWMLS #2596343 · 
+Run 2026-12-19 · NWMLS · NWMLS #2596343 · 
 
 List price **$484,950** · 4 bd / 3 ba · 1669 sf · ? built · ? County · garage: no / unknown
 

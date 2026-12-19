@@ -1,6 +1,6 @@
 # AFH feasibility: 7201 9th Court SE, Lacey, WA 98503
 
-Run 2026-12-18 · Zillow · NWMLS #2525438 · https://www.zillow.com/homedetails/7201-9th-Ct-SE-Lacey-WA-98503/49393720_zpid/
+Run 2026-12-19 · Zillow · NWMLS #2525438 · https://www.zillow.com/homedetails/7201-9th-Ct-SE-Lacey-WA-98503/49393720_zpid/
 
 List price **$489,500** · 3 bd / 3 ba · 1442 sf · ? built · Thurston County · garage: yes
 

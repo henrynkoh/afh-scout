@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98513",
-  "price": 569990,
+  "price": 534990,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2745,
   "lot_acres": 0.09,
   "on_market": "2026-12-10T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -35000,
   "hoa_monthly": 78,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,14 +22,15 @@
   "lon": -122.756764,
   "hero": "https://bpp.mlsgrid.com/images/NWM164445365/3c0542fe-0b15-4d12-8371-182752a0e5df.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8633-62nd-Avenue-SE%2C-Olympia%2C-WA-98513_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8633-62nd-Avenue-SE%2C-Olympia%2C-WA-98513_rb/",
+  "slug": "8633-62nd-avenue-se-olympia-wa-98513",
   "screen": {
-    "pass": false,
+    "pass": true,
     "checks": [
       {
         "name": "Listing price inside scenario band",
-        "state": "fail",
-        "value": 569990,
+        "state": "pass",
+        "value": 534990,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -75,14 +76,72 @@
         "rule": "Thurston / Lewis levy table"
       }
     ],
-    "fails": [
-      "Listing price inside scenario band"
-    ],
+    "fails": [],
     "unknowns": [
       "Garage to convert",
       "Public sewer",
       "County tax rate known"
     ],
     "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-19",
+    "best_score": 4.311055362324798,
+    "verdict": "PASS",
+    "best_case": "At asking $534,990, best tested rent $6,000/mo -> score 4.3/10, $1,102/mo cash flow, IRR 4.3%",
+    "asking_score": 4.311055362324798,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 534990,
+      "rent": 6000,
+      "score": 4.31,
+      "npv": 46789,
+      "irr": 4.28,
+      "cf_mo": 1102,
+      "roi_pct": 120.5
+    },
+    "grid_best_score": 6.129195176064714,
+    "grid_best_verdict": "MARGINAL",
+    "rent_needed_at_ask": 6775,
+    "max_price_at_top_rent": 435000,
+    "cash_needed": 234447,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.13,
+        "irr": 7.2,
+        "cf_mo": 1640
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.49,
+        "irr": 6.26,
+        "cf_mo": 1482
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 4.96,
+        "irr": 5.39,
+        "cf_mo": 1324
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.51,
+        "irr": 4.58,
+        "cf_mo": 1165
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.25,
+        "irr": 4.05,
+        "cf_mo": 1147
+      }
+    ]
   }
 }

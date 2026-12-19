@@ -1,6 +1,6 @@
 # AFH feasibility: 1215 Hall Street SE, Lacey, WA 98503
 
-Run 2026-12-18 · Zillow · NWMLS #2568425 · https://www.zillow.com/homedetails/1215-Hall-St-SE-Lacey-WA-98503/49397065_zpid/
+Run 2026-12-19 · Zillow · NWMLS #2568425 · https://www.zillow.com/homedetails/1215-Hall-St-SE-Lacey-WA-98503/49397065_zpid/
 
 List price **$474,500** · 3 bd / 2 ba · 1604 sf · 1955 built · Thurston County · garage: yes
 

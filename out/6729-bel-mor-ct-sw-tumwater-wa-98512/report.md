@@ -1,6 +1,6 @@
 # AFH feasibility: 6729 Bel Mor Ct SW, Tumwater, WA 98512
 
-Run 2026-12-18 · NWMLS · NWMLS #2587665 · 
+Run 2026-12-19 · NWMLS · NWMLS #2587665 · 
 
 List price **$479,900** · 3 bd / 2 ba · 1449 sf · ? built · ? County · garage: no / unknown
 

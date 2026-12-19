@@ -1,6 +1,6 @@
 # AFH feasibility: 8328 49th Loop SE, Olympia, WA 98513
 
-Run 2026-12-18 · NWMLS · NWMLS #2577195 · 
+Run 2026-12-19 · NWMLS · NWMLS #2577195 · 
 
 List price **$527,000** · 4 bd / 3 ba · 2000 sf · ? built · ? County · garage: no / unknown
 

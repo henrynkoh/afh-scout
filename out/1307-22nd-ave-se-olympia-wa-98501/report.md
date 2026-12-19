@@ -1,6 +1,6 @@
 # AFH feasibility: 1307 22nd Ave SE, Olympia, WA 98501
 
-Run 2026-12-18 · NWMLS · NWMLS #2606977 · 
+Run 2026-12-19 · NWMLS · NWMLS #2606977 · 
 
 List price **$524,950** · 4 bd / 2 ba · 2120 sf · ? built · ? County · garage: no / unknown
 

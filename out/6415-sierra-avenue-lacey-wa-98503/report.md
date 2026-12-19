@@ -1,6 +1,6 @@
 # AFH feasibility: 6415 Sierra Avenue, Lacey, WA 98503
 
-Run 2026-12-18 · NWMLS · NWMLS #2609299 · 
+Run 2026-12-19 · NWMLS · NWMLS #2609299 · 
 
 List price **$525,000** · 4 bd / 2 ba · 2231 sf · ? built · ? County · garage: no / unknown
 

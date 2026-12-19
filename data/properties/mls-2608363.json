@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2608363",
+  "address": "2717 68th Ct SW, Tumwater, WA 98512",
+  "street": "2717 68th Ct SW",
+  "city": "Tumwater",
+  "state": "WA",
+  "zip": "98512",
+  "price": 525000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1716,
+  "lot_acres": 0.23,
+  "on_market": "2026-12-18T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": null,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.986836,
+  "lon": -122.940717,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164413714/7261a312-5053-4264-a10e-d97f8fa71598.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/2717-68th-Ct-SW%2C-Tumwater%2C-WA-98512_rb/",
+  "slug": "2717-68th-ct-sw-tumwater-wa-98512",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 525000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "none",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-19",
+    "best_score": 4.755485612968197,
+    "verdict": "PASS",
+    "best_case": "At asking $525,000, best tested rent $6,000/mo -> score 4.8/10, $1,243/mo cash flow, IRR 5.0%",
+    "asking_score": 4.755485612968197,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 525000,
+      "rent": 6000,
+      "score": 4.76,
+      "npv": 54514,
+      "irr": 5.03,
+      "cf_mo": 1243,
+      "roi_pct": 124.1
+    },
+    "grid_best_score": 6.475029954689725,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6600,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 231750,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.48,
+        "irr": 7.69,
+        "cf_mo": 1718
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.82,
+        "irr": 6.74,
+        "cf_mo": 1560
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.22,
+        "irr": 5.86,
+        "cf_mo": 1402
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.76,
+        "irr": 5.03,
+        "cf_mo": 1243
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.51,
+        "irr": 4.55,
+        "cf_mo": 1225
+      }
+    ]
+  }
+}
