@@ -1,6 +1,6 @@
 # AFH feasibility: 4515 14th Way SE, Lacey, WA 98503
 
-Run 2026-12-19 · NWMLS · NWMLS #2602807 · 
+Run 2026-12-20 · NWMLS · NWMLS #2602807 · 
 
 List price **$529,950** · 3 bd / 2 ba · 1749 sf · ? built · ? County · garage: no / unknown
 

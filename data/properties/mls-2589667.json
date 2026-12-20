@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98512",
+  "mls_id": "2589667",
+  "address": "2328 65th Ct SW, Olympia, WA 98512",
+  "street": "2328 65th Ct SW",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98512",
+  "price": 549000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1944,
+  "lot_acres": 0.7,
+  "on_market": "2026-10-08T00:00:00.000Z",
+  "price_change": -11000,
+  "hoa_monthly": 4.166666666666667,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 46.990212,
+  "lon": -122.932675,
+  "hero": "https://bpp.mlsgrid.com/images/NWM163280676/8605b038-ad93-42fd-b9c8-ff0b36522b50.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98512",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/2328-65th-Ct-SW%2C-Olympia%2C-WA-98512_rb/",
+  "slug": "2328-65th-ct-sw-olympia-wa-98512",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 549000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$4.166666666666667/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-20",
+    "best_score": 4.282342241967415,
+    "verdict": "PASS",
+    "best_case": "At asking $549,000, best tested rent $6,000/mo -> score 4.3/10, $1,087/mo cash flow, IRR 4.3%",
+    "asking_score": 4.282342241967415,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 549000,
+      "rent": 6000,
+      "score": 4.28,
+      "npv": 47593,
+      "irr": 4.27,
+      "cf_mo": 1087,
+      "roi_pct": 120.5
+    },
+    "grid_best_score": 6.456344960114836,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6800,
+    "max_price_at_top_rent": 450000,
+    "cash_needed": 238230,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.46,
+        "irr": 7.67,
+        "cf_mo": 1714
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.8,
+        "irr": 6.72,
+        "cf_mo": 1556
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.21,
+        "irr": 5.83,
+        "cf_mo": 1398
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.74,
+        "irr": 5.01,
+        "cf_mo": 1239
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.5,
+        "irr": 4.52,
+        "cf_mo": 1220
+      }
+    ]
+  }
+}

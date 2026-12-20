@@ -1,6 +1,6 @@
 # AFH feasibility: 2422 Boulevard Heights Loop SE, Olympia, WA 98501
 
-Run 2026-12-19 · Zillow · NWMLS #2575215 · https://www.zillow.com/homedetails/2422-Boulevard-Heights-Loop-SE-Olympia-WA-98501/62804498_zpid/
+Run 2026-12-20 · Zillow · NWMLS #2575215 · https://www.zillow.com/homedetails/2422-Boulevard-Heights-Loop-SE-Olympia-WA-98501/62804498_zpid/
 
 List price **$472,450** · 3 bd / 2 ba · 1524 sf · ? built · Thurston County · garage: yes
 

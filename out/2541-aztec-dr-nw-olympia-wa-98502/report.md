@@ -1,6 +1,6 @@
 # AFH feasibility: 2541 Aztec Dr NW, Olympia, WA 98502
 
-Run 2026-12-19 · NWMLS · NWMLS #2609037 · 
+Run 2026-12-20 · NWMLS · NWMLS #2609037 · 
 
 List price **$547,500** · 4 bd / 2 ba · 1610 sf · ? built · ? County · garage: no / unknown
 

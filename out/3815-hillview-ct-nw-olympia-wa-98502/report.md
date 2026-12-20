@@ -1,6 +1,6 @@
 # AFH feasibility: 3815 Hillview Ct NW, Olympia, WA 98502
 
-Run 2026-12-19 · NWMLS · NWMLS #2533927 · 
+Run 2026-12-20 · NWMLS · NWMLS #2533927 · 
 
 List price **$525,000** · 3 bd / 2 ba · 1648 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 298 SE Winchester Hill Dr, Chehalis, WA 98532
 
-Run 2026-12-19 · NWMLS · NWMLS #2568630 · 
+Run 2026-12-20 · NWMLS · NWMLS #2568630 · 
 
 List price **$550,000** · 3 bd / 3 ba · 2045 sf · ? built · ? County · garage: no / unknown
 
