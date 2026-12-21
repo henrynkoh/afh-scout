@@ -1,6 +1,6 @@
 # AFH feasibility: 3833 Vassar Loop SE, Lacey, WA 98503
 
-Run 2026-12-20 · NWMLS · NWMLS #2604874 · 
+Run 2026-12-21 · NWMLS · NWMLS #2604874 · 
 
 List price **$475,000** · 3 bd / 2 ba · 1132 sf · ? built · ? County · garage: no / unknown
 

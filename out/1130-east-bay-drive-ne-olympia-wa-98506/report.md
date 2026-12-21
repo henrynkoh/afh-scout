@@ -1,6 +1,6 @@
 # AFH feasibility: 1130 East Bay Drive NE, Olympia, WA 98506
 
-Run 2026-12-20 · NWMLS · NWMLS #2597198 · 
+Run 2026-12-21 · NWMLS · NWMLS #2597198 · 
 
 List price **$530,000** · 4 bd / 2 ba · 1752 sf · ? built · ? County · garage: no / unknown
 

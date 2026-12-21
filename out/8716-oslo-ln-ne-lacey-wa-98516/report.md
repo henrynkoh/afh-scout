@@ -1,6 +1,6 @@
 # AFH feasibility: 8716 Oslo Ln NE, Lacey, WA 98516
 
-Run 2026-12-20 · NWMLS · NWMLS #2538629 · 
+Run 2026-12-21 · NWMLS · NWMLS #2538629 · 
 
 List price **$469,000** · 3 bd / 3 ba · 1660 sf · ? built · ? County · garage: no / unknown
 

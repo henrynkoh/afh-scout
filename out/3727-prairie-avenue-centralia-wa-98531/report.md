@@ -1,6 +1,6 @@
 # AFH feasibility: 3727 Prairie Avenue, Centralia, WA 98531
 
-Run 2026-12-20 · Zillow · NWMLS #2593429 · https://www.zillow.com/homedetails/3727-Prairie-Ave-Centralia-WA-98531/61031189_zpid/
+Run 2026-12-21 · Zillow · NWMLS #2593429 · https://www.zillow.com/homedetails/3727-Prairie-Ave-Centralia-WA-98531/61031189_zpid/
 
 List price **$540,000** · 3 bd / 2 ba · 1545 sf · ? built · Lewis County · garage: yes (~720 sf, 24'x30')
 

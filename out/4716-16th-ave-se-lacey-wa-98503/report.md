@@ -1,6 +1,6 @@
 # AFH feasibility: 4716 16th Ave SE, Lacey, WA 98503
 
-Run 2026-12-20 · NWMLS · NWMLS #2589758 · 
+Run 2026-12-21 · NWMLS · NWMLS #2589758 · 
 
 List price **$479,950** · 4 bd / 1 ba · 1236 sf · ? built · ? County · garage: no / unknown
 

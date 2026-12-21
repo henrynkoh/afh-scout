@@ -1,6 +1,6 @@
 # AFH feasibility: 4721 Parkside Drive SE, Lacey, WA 98503
 
-Run 2026-12-20 · Zillow · NWMLS #2550639 · https://www.zillow.com/homedetails/4721-Parkside-Dr-SE-Lacey-WA-98503/49404397_zpid/
+Run 2026-12-21 · Zillow · NWMLS #2550639 · https://www.zillow.com/homedetails/4721-Parkside-Dr-SE-Lacey-WA-98503/49404397_zpid/
 
 List price **$515,000** · 4 bd / 3 ba · 1890 sf · ? built · Thurston County · garage: yes
 

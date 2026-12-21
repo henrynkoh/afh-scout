@@ -1,6 +1,6 @@
 # AFH feasibility: 4812 Luminous (Lot 29) Way NW, Olympia, WA 98502
 
-Run 2026-12-20 · Zillow · NWMLS #2481419 · https://www.zillow.com/homedetails/4812-Luminous-Way-NW-LOT-29-Olympia-WA-98502/460548275_zpid/
+Run 2026-12-21 · Zillow · NWMLS #2481419 · https://www.zillow.com/homedetails/4812-Luminous-Way-NW-LOT-29-Olympia-WA-98502/460548275_zpid/
 
 List price **$524,950** · 3 bd / 3 ba · 2230 sf · ? built · Thurston County · garage: yes
 

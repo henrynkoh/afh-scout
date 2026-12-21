@@ -1,6 +1,6 @@
 # AFH feasibility: 1715 Ham Hill Road, Centralia, WA 98531
 
-Run 2026-12-20 · Zillow · NWMLS #2587186 · https://www.zillow.com/homedetails/1715-Ham-Hill-Rd-Centralia-WA-98531/61013690_zpid/
+Run 2026-12-21 · Zillow · NWMLS #2587186 · https://www.zillow.com/homedetails/1715-Ham-Hill-Rd-Centralia-WA-98531/61013690_zpid/
 
 List price **$545,000** · 3 bd / 2 ba · 2592 sf · ? built · Lewis County · garage: yes
 

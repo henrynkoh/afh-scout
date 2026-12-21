@@ -1,6 +1,6 @@
 # AFH feasibility: 1355 92nd Way SE, Tumwater, WA 98501
 
-Run 2026-12-20 · Zillow · NWMLS #2597133 · https://www.zillow.com/homedetails/1355-92nd-Way-SE-Tumwater-WA-98501/331500977_zpid/
+Run 2026-12-21 · Zillow · NWMLS #2597133 · https://www.zillow.com/homedetails/1355-92nd-Way-SE-Tumwater-WA-98501/331500977_zpid/
 
 List price **$500,000** · 4 bd / 3 ba · 2394 sf · ? built · Thurston County · garage: yes
 
