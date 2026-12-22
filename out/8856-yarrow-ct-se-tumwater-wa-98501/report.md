@@ -1,6 +1,6 @@
 # AFH feasibility: 8856 Yarrow Ct SE, Tumwater, WA 98501
 
-Run 2026-12-21 · NWMLS · NWMLS #2609145 · 
+Run 2026-12-22 · NWMLS · NWMLS #2609145 · 
 
 List price **$525,000** · 3 bd / 3 ba · 2521 sf · ? built · ? County · garage: no / unknown
 

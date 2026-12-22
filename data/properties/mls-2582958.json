@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98513",
-  "price": 519990,
+  "price": 499990,
   "status": "Active",
   "beds": 3,
   "baths": 3,
   "sqft": 1797,
   "lot_acres": 0.09,
   "on_market": "2026-09-18T00:00:00.000Z",
-  "price_change": -15000,
+  "price_change": -20000,
   "hoa_monthly": 78,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.757171,
   "hero": "https://bpp.mlsgrid.com/images/NWM162871643/5994b9f0-9b71-4345-8707-c0f5cee74760.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/8645-62nd-Avenue-SE%2C-Olympia%2C-WA-98513_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/8645-62nd-Avenue-SE%2C-Olympia%2C-WA-98513_rb/",
   "slug": "8645-62nd-avenue-se-olympia-wa-98513",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 519990,
+        "value": 499990,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-21",
-    "best_score": 4.599787825214577,
+    "run_date": "2026-12-22",
+    "best_score": 4.9624541536944315,
     "verdict": "PASS",
-    "best_case": "At asking $519,990, best tested rent $6,000/mo -> score 4.6/10, $1,197/mo cash flow, IRR 4.7%",
-    "asking_score": 4.599787825214577,
+    "best_case": "At asking $499,990, best tested rent $6,000/mo -> score 5.0/10, $1,324/mo cash flow, IRR 5.4%",
+    "asking_score": 4.9624541536944315,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 519990,
+      "price": 499990,
       "rent": 6000,
-      "score": 4.6,
-      "npv": 50949,
-      "irr": 4.74,
-      "cf_mo": 1197,
-      "roi_pct": 122.7
+      "score": 4.96,
+      "npv": 56495,
+      "irr": 5.4,
+      "cf_mo": 1324,
+      "roi_pct": 125.7
     },
     "grid_best_score": 6.129195176064714,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6650,
+    "rent_needed_at_ask": 6500,
     "max_price_at_top_rent": 435000,
-    "cash_needed": 230397,
+    "cash_needed": 224997,
     "passing_combos": 0,
     "top": [
       {

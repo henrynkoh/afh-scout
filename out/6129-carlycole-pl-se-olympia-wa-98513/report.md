@@ -1,19 +1,19 @@
 # AFH feasibility: 6129 Carlycole Pl SE, Olympia, WA 98513
 
-Run 2026-12-21 · NWMLS · NWMLS #2522295 · 
+Run 2026-12-22 · NWMLS · NWMLS #2610561 · 
 
-List price **$549,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
+List price **$489,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $549,990 |
+| Purchase price | $489,990 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $639,990 |
-| Cash needed at 25% down + closing | $238,497 |
+| All-in basis | $579,990 |
+| Cash needed at 25% down + closing | $222,297 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$549,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 549990 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 489990 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 3 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $549,990 | $6,000/mo | $1,007 | $42,629 | 3.8% | >5 years (equity returns at exit) | 118% | **4.0** | PASS |
+| $489,990 | $6,000/mo | $1,387 | $59,268 | 5.7% | >5 years (equity returns at exit) | 127% | **5.2** | MARGINAL |
 
-Thresholds: **$6,900/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,425/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,900/mo rent required at asking** · **$435,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.1/10 (MARGINAL).
-- At the asking price of $549,990 the lease must be $6,900/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $489,990 the lease must be $6,425/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $435,000 or lower. That is the offer number, not the asking price.
-- A cut of $114,990 is worth $728/mo of cash flow and 4.0 points of IRR versus the asking price.
+- A cut of $54,990 is worth $348/mo of cash flow and 2.1 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

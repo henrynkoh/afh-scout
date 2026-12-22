@@ -1,6 +1,6 @@
 # AFH feasibility: 4700 Delta Ln SE, Tumwater, WA 98501
 
-Run 2026-12-21 · NWMLS · NWMLS #2335359 · 
+Run 2026-12-22 · NWMLS · NWMLS #2335359 · 
 
 List price **$499,950** · 3 bd / 2 ba · 2484 sf · ? built · ? County · garage: no / unknown
 

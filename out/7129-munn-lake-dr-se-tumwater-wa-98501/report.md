@@ -1,6 +1,6 @@
 # AFH feasibility: 7129 Munn Lake Dr SE, Tumwater, WA 98501
 
-Run 2026-12-21 · NWMLS · NWMLS #2535053 · 
+Run 2026-12-22 · NWMLS · NWMLS #2535053 · 
 
 List price **$540,000** · 3 bd / 3 ba · 2216 sf · ? built · ? County · garage: no / unknown
 

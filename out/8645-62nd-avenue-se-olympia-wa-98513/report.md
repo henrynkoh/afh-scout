@@ -1,19 +1,19 @@
 # AFH feasibility: 8645 62nd Avenue SE, Olympia, WA 98513
 
-Run 2026-12-21 · NWMLS · NWMLS #2582958 · 
+Run 2026-12-22 · NWMLS · NWMLS #2582958 · 
 
-List price **$519,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
+List price **$499,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $519,990 |
+| Purchase price | $499,990 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $609,990 |
-| Cash needed at 25% down + closing | $230,397 |
+| All-in basis | $589,990 |
+| Cash needed at 25% down + closing | $224,997 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$519,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 519990 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 499990 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 3 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $519,990 | $6,000/mo | $1,197 | $50,949 | 4.7% | >5 years (equity returns at exit) | 123% | **4.6** | PASS |
+| $499,990 | $6,000/mo | $1,324 | $56,495 | 5.4% | >5 years (equity returns at exit) | 126% | **5.0** | PASS |
 
-Thresholds: **$6,650/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,500/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,650/mo rent required at asking** · **$435,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.1/10 (MARGINAL).
-- At the asking price of $519,990 the lease must be $6,650/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $499,990 the lease must be $6,500/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $435,000 or lower. That is the offer number, not the asking price.
-- A cut of $84,990 is worth $538/mo of cash flow and 3.1 points of IRR versus the asking price.
+- A cut of $64,990 is worth $411/mo of cash flow and 2.4 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

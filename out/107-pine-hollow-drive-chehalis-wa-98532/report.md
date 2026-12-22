@@ -1,6 +1,6 @@
 # AFH feasibility: 107 Pine Hollow Drive, Chehalis, WA 98532
 
-Run 2026-12-21 · Zillow · NWMLS #2556074 · https://www.zillow.com/homedetails/107-Pine-Hollow-Dr-Chehalis-WA-98532/463940101_zpid/
+Run 2026-12-22 · Zillow · NWMLS #2556074 · https://www.zillow.com/homedetails/107-Pine-Hollow-Dr-Chehalis-WA-98532/463940101_zpid/
 
 List price **$549,990** · 4 bd / 3 ba · 2745 sf · 2026 built · Lewis County · garage: yes
 

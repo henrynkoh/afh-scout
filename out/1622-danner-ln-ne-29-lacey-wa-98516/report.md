@@ -1,6 +1,6 @@
 # AFH feasibility: 1622 Danner Ln NE # 29, Lacey, WA 98516
 
-Run 2026-12-21 · NWMLS · NWMLS #2607537 · 
+Run 2026-12-22 · NWMLS · NWMLS #2607537 · 
 
 List price **$484,995** · 3 bd / 3 ba · 1395 sf · ? built · ? County · garage: no / unknown
 

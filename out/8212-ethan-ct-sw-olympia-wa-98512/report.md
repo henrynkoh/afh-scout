@@ -1,6 +1,6 @@
 # AFH feasibility: 8212 Ethan Ct SW, Olympia, WA 98512
 
-Run 2026-12-21 · NWMLS · NWMLS #2537497 · 
+Run 2026-12-22 · NWMLS · NWMLS #2537497 · 
 
 List price **$499,000** · 3 bd / 2 ba · 1632 sf · ? built · ? County · garage: no / unknown
 
