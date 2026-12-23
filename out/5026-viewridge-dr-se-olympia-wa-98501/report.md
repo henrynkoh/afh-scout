@@ -1,6 +1,6 @@
 # AFH feasibility: 5026 Viewridge Dr SE, Olympia, WA 98501
 
-Run 2026-12-22 · NWMLS · NWMLS #2608590 · 
+Run 2026-12-23 · NWMLS · NWMLS #2608590 · 
 
 List price **$500,000** · 3 bd / 2 ba · 1358 sf · ? built · ? County · garage: no / unknown
 

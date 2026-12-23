@@ -1,6 +1,6 @@
 # AFH feasibility: 1136 5th Ave SE, Olympia, WA 98501
 
-Run 2026-12-22 · NWMLS · NWMLS #2609548 · 
+Run 2026-12-23 · NWMLS · NWMLS #2609548 · 
 
 List price **$475,000** · 4 bd / 2 ba · 2266 sf · ? built · ? County · garage: no / unknown
 

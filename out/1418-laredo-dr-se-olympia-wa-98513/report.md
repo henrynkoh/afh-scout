@@ -1,6 +1,6 @@
 # AFH feasibility: 1418 Laredo Dr SE, Olympia, WA 98513
 
-Run 2026-12-22 · NWMLS · NWMLS #2596245 · 
+Run 2026-12-23 · NWMLS · NWMLS #2596245 · 
 
 List price **$470,000** · 4 bd / 3 ba · 2204 sf · ? built · ? County · garage: no / unknown
 

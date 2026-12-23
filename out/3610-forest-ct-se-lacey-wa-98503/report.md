@@ -1,6 +1,6 @@
 # AFH feasibility: 3610 Forest Ct SE, Lacey, WA 98503
 
-Run 2026-12-22 · NWMLS · NWMLS #2577212 · 
+Run 2026-12-23 · NWMLS · NWMLS #2577212 · 
 
 List price **$539,900** · 3 bd / 2 ba · 2150 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 16714 Hauk Ln SW, Rochester, WA 98579
 
-Run 2026-12-22 · NWMLS · NWMLS #2606421 · 
+Run 2026-12-23 · NWMLS · NWMLS #2606421 · 
 
 List price **$479,000** · 3 bd / 2 ba · 1568 sf · ? built · ? County · garage: no / unknown
 

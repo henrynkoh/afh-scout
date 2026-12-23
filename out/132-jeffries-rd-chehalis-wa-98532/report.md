@@ -1,6 +1,6 @@
 # AFH feasibility: 132 Jeffries Rd, Chehalis, WA 98532
 
-Run 2026-12-22 · NWMLS · NWMLS #2607797 · 
+Run 2026-12-23 · NWMLS · NWMLS #2607797 · 
 
 List price **$499,000** · 3 bd / 2 ba · 1615 sf · ? built · ? County · garage: no / unknown
 

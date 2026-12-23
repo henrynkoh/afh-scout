@@ -1,19 +1,19 @@
 # AFH feasibility: 110 Pine Hollow Dr, Chehalis, WA 98532
 
-Run 2026-12-22 · NWMLS · NWMLS #2603451 · 
+Run 2026-12-23 · NWMLS · NWMLS #2603451 · 
 
-List price **$508,490** · 4 bd / 3 ba · 2155 sf · ? built · ? County · garage: no / unknown
+List price **$513,490** · 4 bd / 3 ba · 2155 sf · ? built · ? County · garage: no / unknown
 
 ## 1. All-in basis
 
 | Line | Amount |
 |---|---|
-| Purchase price | $508,490 |
+| Purchase price | $513,490 |
 | Holding cost (6 mo: mortgage + tax + insurance + HOA) | $20,000 |
 | Remodel for AFH conversion | $60,000 |
 | Extra / contingency | $10,000 |
-| All-in basis | $598,490 |
-| Cash needed at 25% down + closing | $227,292 |
+| All-in basis | $603,490 |
+| Cash needed at 25% down + closing | $228,642 |
 
 ## 2. Market factors used
 
@@ -31,7 +31,7 @@ List price **$508,490** · 4 bd / 3 ba · 2155 sf · ? built · ? County · gara
 
 | Filter | Result | Value | Rule |
 |---|---|---|---|
-| Listing price inside scenario band | PASS | 508490 | $450,000 - $550,000 |
+| Listing price inside scenario band | PASS | 513490 | $450,000 - $550,000 |
 | Actively for sale | PASS | Active | Active / coming soon |
 | Single-family residence | PASS | Single Family Residence | Detached house (AFH occupancy) |
 | Bedrooms for the existing home | PASS | 4 | >= 3 bd in main home |
@@ -46,9 +46,9 @@ Result: **PASS - worth a feasibility run**
 
 | Ask | Best tested rent | Cash flow /mo | NPV | IRR | Operational payback | ROI | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| $508,490 | $6,000/mo | $1,273 | $54,329 | 5.1% | >5 years (equity returns at exit) | 124% | **4.8** | PASS |
+| $513,490 | $6,000/mo | $1,241 | $52,942 | 5.0% | >5 years (equity returns at exit) | 124% | **4.7** | PASS |
 
-Thresholds: **$6,575/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
+Thresholds: **$6,600/mo rent required at asking** · **$435,000 maximum price at $6,000/mo rent**.
 
 ## 5. Top 5 scenario combinations
 
@@ -99,9 +99,9 @@ Thresholds: **$6,575/mo rent required at asking** · **$435,000 maximum price at
 ## 9. Judgement and next actions
 
 - No combination in the 5x5 grid clears 6.5/10 at today's factors. Best in-band result is 6.1/10 (MARGINAL).
-- At the asking price of $508,490 the lease must be $6,575/mo to reach 6.5/10 (the grid tops out at $6,000).
+- At the asking price of $513,490 the lease must be $6,600/mo to reach 6.5/10 (the grid tops out at $6,000).
 - Holding rent at $6,000/mo, the purchase has to be $435,000 or lower. That is the offer number, not the asking price.
-- A cut of $73,490 is worth $465/mo of cash flow and 2.7 points of IRR versus the asking price.
+- A cut of $78,490 is worth $497/mo of cash flow and 2.8 points of IRR versus the asking price.
 - Before an offer: sewer/septic letter, garage slab and header check, and a DSHS pre-licensing walkthrough. Those three decide whether the $60,000 remodel is real.
 - After an offer: the WABO plan review package (site plan, structural, energy, smoke/CO, mechanical) can be generated from the houseBIM toolchain so the conversion does not stall at inspection.
 - Rent basis to confirm: the grid tests an AFH-ready whole-home lease. A plain family rental sits lower - see the rent reality section before trusting the high-rent rows.

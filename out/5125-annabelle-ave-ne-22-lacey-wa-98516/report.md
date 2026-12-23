@@ -1,6 +1,6 @@
 # AFH feasibility: 5125 Annabelle Ave NE # 22, Lacey, WA 98516
 
-Run 2026-12-22 · NWMLS · NWMLS #2610652 · 
+Run 2026-12-23 · NWMLS · NWMLS #2610652 · 
 
 List price **$504,995** · 3 bd / 3 ba · 1627 sf · ? built · ? County · garage: no / unknown
 

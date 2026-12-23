@@ -1,6 +1,6 @@
 # AFH feasibility: 217 Serene View Pl NW, Olympia, WA 98502
 
-Run 2026-12-22 · NWMLS · NWMLS #2598149 · 
+Run 2026-12-23 · NWMLS · NWMLS #2598149 · 
 
 List price **$497,950** · 3 bd / 3 ba · 2070 sf · ? built · ? County · garage: no / unknown
 

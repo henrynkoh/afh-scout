@@ -1,6 +1,6 @@
 # AFH feasibility: 5129 Annabelle Ave NE # 21, Lacey, WA 98516
 
-Run 2026-12-22 · NWMLS · NWMLS #2610649 · 
+Run 2026-12-23 · NWMLS · NWMLS #2610649 · 
 
 List price **$524,995** · 3 bd / 3 ba · 1683 sf · ? built · ? County · garage: no / unknown
 
