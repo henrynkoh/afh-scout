@@ -1,6 +1,6 @@
 # AFH feasibility: 2717 68th Ct SW, Tumwater, WA 98512
 
-Run 2026-12-23 · NWMLS · NWMLS #2608363 · 
+Run 2026-12-24 · NWMLS · NWMLS #2608363 · 
 
 List price **$525,000** · 3 bd / 2 ba · 1716 sf · ? built · ? County · garage: no / unknown
 

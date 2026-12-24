@@ -7,14 +7,14 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98501",
-  "price": 429950,
+  "price": 429050,
   "status": "Active",
   "beds": 3,
   "baths": 3,
   "sqft": 1563,
   "lot_acres": 0.16,
   "on_market": "2026-07-30T00:00:00.000Z",
-  "price_change": -15000,
+  "price_change": -900,
   "hoa_monthly": null,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -29,7 +29,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 429950,
+        "value": 429050,
         "rule": "$450,000 - $550,000"
       },
       {

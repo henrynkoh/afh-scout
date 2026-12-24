@@ -1,6 +1,6 @@
 # AFH feasibility: 430 SW Newaukum Ave, Chehalis, WA 98532
 
-Run 2026-12-23 · NWMLS · NWMLS #2610006 · 
+Run 2026-12-24 · NWMLS · NWMLS #2610006 · 
 
 List price **$510,000** · 5 bd / 2 ba · 2291 sf · ? built · ? County · garage: no / unknown
 

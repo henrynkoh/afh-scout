@@ -1,6 +1,6 @@
 # AFH feasibility: 1719 Tullis St NE, Olympia, WA 98506
 
-Run 2026-12-23 · NWMLS · NWMLS #2602998 · 
+Run 2026-12-24 · NWMLS · NWMLS #2602998 · 
 
 List price **$520,000** · 4 bd / 2 ba · 1474 sf · ? built · ? County · garage: no / unknown
 

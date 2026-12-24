@@ -7,7 +7,7 @@
   "city": "Lacey",
   "state": "WA",
   "zip": "98516",
-  "price": 574995,
+  "price": 569995,
   "status": "Active",
   "beds": 5,
   "baths": 3,
@@ -29,7 +29,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 574995,
+        "value": 569995,
         "rule": "$450,000 - $550,000"
       },
       {

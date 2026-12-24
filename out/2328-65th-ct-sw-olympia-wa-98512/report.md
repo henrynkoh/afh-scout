@@ -1,6 +1,6 @@
 # AFH feasibility: 2328 65th Ct SW, Olympia, WA 98512
 
-Run 2026-12-23 · NWMLS · NWMLS #2589667 · 
+Run 2026-12-24 · NWMLS · NWMLS #2589667 · 
 
 List price **$549,000** · 3 bd / 2 ba · 1944 sf · ? built · ? County · garage: no / unknown
 

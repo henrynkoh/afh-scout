@@ -1,6 +1,6 @@
 # AFH feasibility: 8714 62nd Ct SE, Olympia, WA 98513
 
-Run 2026-12-23 · NWMLS · NWMLS #2610562 · 
+Run 2026-12-24 · NWMLS · NWMLS #2610562 · 
 
 List price **$504,990** · 3 bd / 3 ba · 1959 sf · ? built · ? County · garage: no / unknown
 

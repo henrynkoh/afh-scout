@@ -1,6 +1,6 @@
 # AFH feasibility: 7054 Flute St SE, Lacey, WA 98513
 
-Run 2026-12-23 · NWMLS · NWMLS #2598404 · 
+Run 2026-12-24 · NWMLS · NWMLS #2598404 · 
 
 List price **$499,000** · 3 bd / 3 ba · 2024 sf · ? built · ? County · garage: no / unknown
 

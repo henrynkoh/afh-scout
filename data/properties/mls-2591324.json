@@ -7,14 +7,14 @@
   "city": "Lacey",
   "state": "WA",
   "zip": "98516",
-  "price": 539950,
+  "price": 510000,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2303,
   "lot_acres": 0.1,
   "on_market": "2026-10-07T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -19950,
   "hoa_monthly": 66.49,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,7 +22,7 @@
   "lon": -122.785098,
   "hero": "https://bpp.mlsgrid.com/images/NWM163388246/653d814d-42e7-4bcc-a419-4a5bfc7110fe.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/7108-Raptor-Ave-NE%2C-Lacey%2C-WA-98516_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/7108-Raptor-Ave-NE%2C-Lacey%2C-WA-98516_rb/",
   "slug": "7108-raptor-ave-ne-lacey-wa-98516",
   "screen": {
     "pass": true,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 539950,
+        "value": 510000,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-23",
-    "best_score": 4.248888658449864,
+    "run_date": "2026-12-24",
+    "best_score": 4.814194540321304,
     "verdict": "PASS",
-    "best_case": "At asking $539,950, best tested rent $6,000/mo -> score 4.2/10, $1,082/mo cash flow, IRR 4.2%",
-    "asking_score": 4.248888658449864,
+    "best_case": "At asking $510,000, best tested rent $6,000/mo -> score 4.8/10, $1,272/mo cash flow, IRR 5.1%",
+    "asking_score": 4.814194540321304,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 539950,
+      "price": 510000,
       "rent": 6000,
-      "score": 4.25,
-      "npv": 46145,
-      "irr": 4.19,
-      "cf_mo": 1082,
-      "roi_pct": 120.1
+      "score": 4.81,
+      "npv": 54450,
+      "irr": 5.13,
+      "cf_mo": 1272,
+      "roi_pct": 124.5
     },
     "grid_best_score": 6.179702855020632,
     "grid_best_verdict": "MARGINAL",
-    "rent_needed_at_ask": 6800,
+    "rent_needed_at_ask": 6575,
     "max_price_at_top_rent": 440000,
-    "cash_needed": 235787,
+    "cash_needed": 227700,
     "passing_combos": 0,
     "top": [
       {

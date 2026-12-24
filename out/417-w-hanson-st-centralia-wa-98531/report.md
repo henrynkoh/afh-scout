@@ -1,6 +1,6 @@
 # AFH feasibility: 417 W Hanson St, Centralia, WA 98531
 
-Run 2026-12-23 · NWMLS · NWMLS #2565578 · 
+Run 2026-12-24 · NWMLS · NWMLS #2565578 · 
 
 List price **$549,500** · 3 bd / 2 ba · 2717 sf · ? built · ? County · garage: no / unknown
 

@@ -7,14 +7,14 @@
   "city": "Lacey",
   "state": "WA",
   "zip": "98516",
-  "price": 569995,
+  "price": 564995,
   "status": "Active",
   "beds": 4,
   "baths": 3,
   "sqft": 2251,
   "lot_acres": 0.09,
   "on_market": "2026-08-30T00:00:00.000Z",
-  "price_change": -50000,
+  "price_change": -5000,
   "hoa_monthly": 105,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -22,14 +22,14 @@
   "lon": -122.816104,
   "hero": "https://bpp.mlsgrid.com/images/NWM162469989/3404021d-a444-4ef8-85ce-ef18bbd0cbf2.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98516",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/1562-Fiona-St-NE-61%2C-Lacey%2C-WA-98516_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/1562-Fiona-St-NE-61%2C-Lacey%2C-WA-98516_rb/",
   "screen": {
     "pass": false,
     "checks": [
       {
         "name": "Listing price inside scenario band",
         "state": "fail",
-        "value": 569995,
+        "value": 564995,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -54,7 +54,7 @@
         "name": "Garage to convert",
         "state": "unknown",
         "value": "unknown",
-        "rule": ">= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
       },
       {
         "name": "HOA carry",

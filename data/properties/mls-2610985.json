@@ -1,0 +1,90 @@
+{
+  "source": "NWMLS",
+  "source_area": "98506",
+  "mls_id": "2610985",
+  "address": "3711 22nd Ave NE, Olympia, WA 98506",
+  "street": "3711 22nd Ave NE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98506",
+  "price": 570000,
+  "status": "First Look",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1784,
+  "lot_acres": 0.14,
+  "on_market": "2026-12-23T00:00:00.000Z",
+  "price_change": null,
+  "hoa_monthly": 115,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.064319,
+  "lon": -122.839754,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164567650/71d2d82c-ca9b-4666-82d7-d5efa21b6ac0.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98506",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3711-22nd-Ave-NE%2C-Olympia%2C-WA-98506_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 570000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "fail",
+        "value": "First Look",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "unknown",
+        "value": "$115/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band",
+      "Actively for sale"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "HOA carry",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

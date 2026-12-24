@@ -1,0 +1,88 @@
+{
+  "source": "NWMLS",
+  "source_area": "98513",
+  "mls_id": "2605379",
+  "address": "7415 49th Ave SE, Olympia, WA 98513",
+  "street": "7415 49th Ave SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98513",
+  "price": 439000,
+  "status": "Active",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1567,
+  "lot_acres": 0.29,
+  "on_market": "2026-11-20T00:00:00.000Z",
+  "price_change": -10000,
+  "hoa_monthly": 16.666666666666668,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.003361,
+  "lon": -122.782483,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164233721/9fca139a-dce6-4d43-9aa5-0089280e6b56.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/7415-49th-Ave-SE%2C-Olympia%2C-WA-98513_rb/",
+  "screen": {
+    "pass": false,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "fail",
+        "value": 439000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 4,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$16.666666666666668/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [
+      "Listing price inside scenario band"
+    ],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  }
+}

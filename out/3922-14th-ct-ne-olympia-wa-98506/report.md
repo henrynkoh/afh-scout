@@ -1,6 +1,6 @@
 # AFH feasibility: 3922 14th Ct NE, Olympia, WA 98506
 
-Run 2026-12-23 · NWMLS · NWMLS #2561723 · 
+Run 2026-12-24 · NWMLS · NWMLS #2561723 · 
 
 List price **$512,000** · 3 bd / 2 ba · 1476 sf · ? built · ? County · garage: no / unknown
 

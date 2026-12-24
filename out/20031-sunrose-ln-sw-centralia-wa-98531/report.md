@@ -1,6 +1,6 @@
 # AFH feasibility: 20031 Sunrose Ln SW, Centralia, WA 98531
 
-Run 2026-12-23 · NWMLS · NWMLS #2583694 · 
+Run 2026-12-24 · NWMLS · NWMLS #2583694 · 
 
 List price **$454,000** · 3 bd / 2 ba · 1504 sf · ? built · ? County · garage: no / unknown
 

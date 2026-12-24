@@ -1,6 +1,6 @@
 # AFH feasibility: 1713 Jasmine St NW, Olympia, WA 98502
 
-Run 2026-12-23 · NWMLS · NWMLS #2601027 · 
+Run 2026-12-24 · NWMLS · NWMLS #2601027 · 
 
 List price **$450,000** · 3 bd / 2 ba · 1293 sf · ? built · ? County · garage: no / unknown
 
