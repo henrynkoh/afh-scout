@@ -1,6 +1,6 @@
 # AFH feasibility: 3245 57th Ave SE, Olympia, WA 98501
 
-Run 2026-12-24 · NWMLS · NWMLS #2582578 · 
+Run 2026-12-25 · NWMLS · NWMLS #2582578 · 
 
 List price **$485,000** · 3 bd / 3 ba · 2031 sf · ? built · ? County · garage: no / unknown
 

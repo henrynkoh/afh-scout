@@ -1,6 +1,6 @@
 # AFH feasibility: 2821 Jackson Hwy, Chehalis, WA 98532
 
-Run 2026-12-24 · NWMLS · NWMLS #2610503 · 
+Run 2026-12-25 · NWMLS · NWMLS #2610503 · 
 
 List price **$487,500** · 3 bd / 2 ba · 1704 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 9725 Channel Dr NW, Olympia, WA 98502
 
-Run 2026-12-24 · NWMLS · NWMLS #2528782 · 
+Run 2026-12-25 · NWMLS · NWMLS #2528782 · 
 
 List price **$450,000** · 3 bd / 2 ba · 1710 sf · ? built · ? County · garage: no / unknown
 

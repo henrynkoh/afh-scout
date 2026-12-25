@@ -1,6 +1,6 @@
 # AFH feasibility: 8331 Ostrom Ave SE # 102, Lacey, WA 98513
 
-Run 2026-12-24 · NWMLS · NWMLS #2515508 · 
+Run 2026-12-25 · NWMLS · NWMLS #2515508 · 
 
 List price **$459,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
 

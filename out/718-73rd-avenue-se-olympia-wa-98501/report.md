@@ -1,6 +1,6 @@
 # AFH feasibility: 718 73rd Avenue SE, Olympia, WA 98501
 
-Run 2026-12-24 · NWMLS · NWMLS #2577873 · 
+Run 2026-12-25 · NWMLS · NWMLS #2577873 · 
 
 List price **$479,995** · 3 bd / 2 ba · 1092 sf · ? built · ? County · garage: no / unknown
 

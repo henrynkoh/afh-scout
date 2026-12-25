@@ -1,6 +1,6 @@
 # AFH feasibility: 7021 Alta Vista Drive SE, Tumwater, WA 98501
 
-Run 2026-12-24 · Zillow · NWMLS #2592848 · https://www.zillow.com/homedetails/7021-Alta-Vista-Dr-SE-Tumwater-WA-98501/157374347_zpid/
+Run 2026-12-25 · Zillow · NWMLS #2592848 · https://www.zillow.com/homedetails/7021-Alta-Vista-Dr-SE-Tumwater-WA-98501/157374347_zpid/
 
 List price **$499,999** · 3 bd / 2 ba · 1500 sf · ? built · Thurston County · garage: yes
 

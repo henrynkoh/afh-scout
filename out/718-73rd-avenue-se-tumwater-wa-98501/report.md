@@ -1,6 +1,6 @@
 # AFH feasibility: 718 73rd Avenue SE, Tumwater, WA 98501
 
-Run 2026-12-24 · Zillow · NWMLS #2577873 · https://www.zillow.com/homedetails/718-73rd-Ave-SE-Tumwater-WA-98501/49358455_zpid/
+Run 2026-12-25 · Zillow · NWMLS #2577873 · https://www.zillow.com/homedetails/718-73rd-Ave-SE-Tumwater-WA-98501/49358455_zpid/
 
 List price **$489,995** · 3 bd / 2 ba · 1092 sf · ? built · Thurston County · garage: yes
 

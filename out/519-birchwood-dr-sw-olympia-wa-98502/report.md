@@ -1,6 +1,6 @@
 # AFH feasibility: 519 Birchwood Dr SW, Olympia, WA 98502
 
-Run 2026-12-24 · NWMLS · NWMLS #2589754 · 
+Run 2026-12-25 · NWMLS · NWMLS #2589754 · 
 
 List price **$549,990** · 4 bd / 3 ba · 2282 sf · ? built · ? County · garage: no / unknown
 

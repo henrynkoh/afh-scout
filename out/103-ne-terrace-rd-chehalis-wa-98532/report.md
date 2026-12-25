@@ -1,6 +1,6 @@
 # AFH feasibility: 103 NE Terrace Rd, Chehalis, WA 98532
 
-Run 2026-12-24 · NWMLS · NWMLS #2562051 · 
+Run 2026-12-25 · NWMLS · NWMLS #2562051 · 
 
 List price **$455,000** · 3 bd / 2 ba · 1748 sf · ? built · ? County · garage: no / unknown
 

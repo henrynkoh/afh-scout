@@ -1,6 +1,6 @@
 # AFH feasibility: 1225 Solar Ct NE, Olympia, WA 98516
 
-Run 2026-12-24 · NWMLS · NWMLS #2532601 · 
+Run 2026-12-25 · NWMLS · NWMLS #2532601 · 
 
 List price **$475,000** · 4 bd / 2 ba · 1818 sf · ? built · ? County · garage: no / unknown
 

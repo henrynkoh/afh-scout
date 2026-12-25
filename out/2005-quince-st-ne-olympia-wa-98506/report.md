@@ -1,6 +1,6 @@
 # AFH feasibility: 2005 Quince St NE, Olympia, WA 98506
 
-Run 2026-12-24 · NWMLS · NWMLS #2610771 · 
+Run 2026-12-25 · NWMLS · NWMLS #2610771 · 
 
 List price **$535,000** · 4 bd / 3 ba · 1793 sf · ? built · ? County · garage: no / unknown
 

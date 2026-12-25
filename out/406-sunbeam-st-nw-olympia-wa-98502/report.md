@@ -1,6 +1,6 @@
 # AFH feasibility: 406 Sunbeam St NW, Olympia, WA 98502
 
-Run 2026-12-24 · NWMLS · NWMLS #2603096 · 
+Run 2026-12-25 · NWMLS · NWMLS #2603096 · 
 
 List price **$549,950** · 4 bd / 3 ba · 2330 sf · ? built · ? County · garage: no / unknown
 
