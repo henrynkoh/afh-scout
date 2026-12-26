@@ -1,6 +1,6 @@
 # AFH feasibility: 5146 180th Trl SW, Rochester, WA 98579
 
-Run 2026-12-25 · NWMLS · NWMLS #2537937 · 
+Run 2026-12-26 · NWMLS · NWMLS #2537937 · 
 
 List price **$480,000** · 3 bd / 2 ba · 1486 sf · ? built · ? County · garage: no / unknown
 

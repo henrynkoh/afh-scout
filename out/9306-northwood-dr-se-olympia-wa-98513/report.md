@@ -1,6 +1,6 @@
 # AFH feasibility: 9306 Northwood Dr SE, Olympia, WA 98513
 
-Run 2026-12-25 · NWMLS · NWMLS #2521580 · 
+Run 2026-12-26 · NWMLS · NWMLS #2521580 · 
 
 List price **$500,000** · 3 bd / 3 ba · 2077 sf · ? built · ? County · garage: no / unknown
 

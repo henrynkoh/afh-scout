@@ -1,6 +1,6 @@
 # AFH feasibility: 8367 Ostrom Ave SE # 96, Lacey, WA 98513
 
-Run 2026-12-25 · NWMLS · NWMLS #2596818 · 
+Run 2026-12-26 · NWMLS · NWMLS #2596818 · 
 
 List price **$479,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
 

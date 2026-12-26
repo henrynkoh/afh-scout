@@ -1,6 +1,6 @@
 # AFH feasibility: 1411 Lybarger St SE, Olympia, WA 98501
 
-Run 2026-12-25 · NWMLS · NWMLS #2611075 · 
+Run 2026-12-26 · NWMLS · NWMLS #2611075 · 
 
 List price **$475,000** · 5 bd / 2 ba · 1693 sf · ? built · ? County · garage: no / unknown
 

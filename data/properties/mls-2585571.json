@@ -85,7 +85,7 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "best_score": 4.685152291313519,
     "verdict": "PASS",
     "best_case": "At asking $529,000, best tested rent $6,000/mo -> score 4.7/10, $1,218/mo cash flow, IRR 4.9%",

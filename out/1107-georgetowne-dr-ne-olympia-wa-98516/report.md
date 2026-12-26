@@ -1,6 +1,6 @@
 # AFH feasibility: 1107 Georgetowne Dr NE, Olympia, WA 98516
 
-Run 2026-12-25 · NWMLS · NWMLS #2574036 · 
+Run 2026-12-26 · NWMLS · NWMLS #2574036 · 
 
 List price **$510,000** · 3 bd / 2 ba · 1908 sf · ? built · ? County · garage: no / unknown
 

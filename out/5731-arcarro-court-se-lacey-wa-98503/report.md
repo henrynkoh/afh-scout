@@ -1,6 +1,6 @@
 # AFH feasibility: 5731 Arcarro Court SE, Lacey, WA 98503
 
-Run 2026-12-25 · Zillow · NWMLS #2585091 · https://www.zillow.com/homedetails/5731-Arcarro-Ct-SE-Lacey-WA-98503/89137866_zpid/
+Run 2026-12-26 · Zillow · NWMLS #2585091 · https://www.zillow.com/homedetails/5731-Arcarro-Ct-SE-Lacey-WA-98503/89137866_zpid/
 
 List price **$539,000** · 3 bd / 2 ba · 1890 sf · ? built · Thurston County · garage: yes
 

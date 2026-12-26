@@ -1,6 +1,6 @@
 # AFH feasibility: 117 Stan View Dr, Napavine, WA 98532
 
-Run 2026-12-25 · NWMLS · NWMLS #2593052 · 
+Run 2026-12-26 · NWMLS · NWMLS #2593052 · 
 
 List price **$475,000** · 3 bd / 2 ba · 1440 sf · ? built · ? County · garage: no / unknown
 
