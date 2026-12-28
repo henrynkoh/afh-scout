@@ -1,6 +1,6 @@
 # AFH feasibility: 307 X Street, Tumwater, WA 98501
 
-Run 2026-12-27 · NWMLS · NWMLS #2568739 · 
+Run 2026-12-28 · NWMLS · NWMLS #2568739 · 
 
 List price **$475,000** · 3 bd / 2 ba · 1734 sf · ? built · ? County · garage: no / unknown
 
