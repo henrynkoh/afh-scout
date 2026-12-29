@@ -1,6 +1,6 @@
 # AFH feasibility: 4721 Parkside Dr SE, Lacey, WA 98503
 
-Run 2026-12-28 · NWMLS · NWMLS #2550639 · 
+Run 2026-12-29 · NWMLS · NWMLS #2550639 · 
 
 List price **$499,000** · 4 bd / 3 ba · 1890 sf · ? built · ? County · garage: no / unknown
 
