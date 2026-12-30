@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98503",
+  "mls_id": "2611209",
+  "address": "3813 Vassar Loop SE, Olympia, WA 98503",
+  "street": "3813 Vassar Loop SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98503",
+  "price": 480000,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1368,
+  "lot_acres": 0.31,
+  "on_market": "2026-12-29T00:00:00.000Z",
+  "price_change": 0,
+  "hoa_monthly": 29.166666666666668,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.010977,
+  "lon": -122.757333,
+  "hero": "https://bpp.mlsgrid.com/images/NWM164581200/009fc7dd-a532-4a93-b98f-18431203096b.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98503",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3813-Vassar-Loop-SE%2C-Olympia%2C-WA-98503_rb/",
+  "slug": "3813-vassar-loop-se-olympia-wa-98503",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 480000,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$29.166666666666668/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2026-12-30",
+    "best_score": 5.576168614318091,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $480,000, best tested rent $6,000/mo -> score 5.6/10, $1,499/mo cash flow, IRR 6.4%",
+    "asking_score": 5.576168614318091,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 480000,
+      "rent": 6000,
+      "score": 5.58,
+      "npv": 65140,
+      "irr": 6.38,
+      "cf_mo": 1499,
+      "roi_pct": 130.2
+    },
+    "grid_best_score": 6.344734577437707,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6275,
+    "max_price_at_top_rent": 445000,
+    "cash_needed": 219600,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.34,
+        "irr": 7.51,
+        "cf_mo": 1689
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.7,
+        "irr": 6.56,
+        "cf_mo": 1531
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.12,
+        "irr": 5.68,
+        "cf_mo": 1373
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.66,
+        "irr": 4.86,
+        "cf_mo": 1214
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.42,
+        "irr": 4.36,
+        "cf_mo": 1195
+      }
+    ]
+  }
+}

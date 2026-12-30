@@ -1,6 +1,6 @@
 # AFH feasibility: 427 Sawmill Ct SE, Olympia, WA 98513
 
-Run 2026-12-29 · NWMLS · NWMLS #2472802 · 
+Run 2026-12-30 · NWMLS · NWMLS #2472802 · 
 
 List price **$539,999** · 3 bd / 2 ba · 1966 sf · ? built · ? County · garage: no / unknown
 
