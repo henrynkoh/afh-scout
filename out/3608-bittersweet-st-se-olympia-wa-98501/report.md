@@ -1,6 +1,6 @@
 # AFH feasibility: 3608 Bittersweet St SE, Olympia, WA 98501
 
-Run 2026-12-30 · NWMLS · NWMLS #2515784 · 
+Run 2026-12-31 · NWMLS · NWMLS #2515784 · 
 
 List price **$495,000** · 3 bd / 3 ba · 1569 sf · ? built · ? County · garage: no / unknown
 

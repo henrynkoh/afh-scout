@@ -1,6 +1,6 @@
 # AFH feasibility: 3813 Vassar Loop SE, Olympia, WA 98503
 
-Run 2026-12-30 · NWMLS · NWMLS #2611209 · 
+Run 2026-12-31 · NWMLS · NWMLS #2611209 · 
 
 List price **$480,000** · 3 bd / 2 ba · 1368 sf · ? built · ? County · garage: no / unknown
 

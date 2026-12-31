@@ -7,14 +7,14 @@
   "city": "Centralia",
   "state": "WA",
   "zip": "98531",
-  "price": 549500,
+  "price": 539500,
   "status": "Active",
   "beds": 3,
   "baths": 2,
   "sqft": 2717,
   "lot_acres": 0.15,
   "on_market": "2026-08-07T00:00:00.000Z",
-  "price_change": 0,
+  "price_change": -10000,
   "hoa_monthly": null,
   "type": "Single Family Residence",
   "garage_yn": null,
@@ -30,7 +30,7 @@
       {
         "name": "Listing price inside scenario band",
         "state": "pass",
-        "value": 549500,
+        "value": 539500,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -85,26 +85,26 @@
     "garage_beds": null
   },
   "last_result": {
-    "run_date": "2026-12-30",
-    "best_score": 4.286785697330672,
+    "run_date": "2026-12-31",
+    "best_score": 4.486865042902641,
     "verdict": "PASS",
-    "best_case": "At asking $549,500, best tested rent $6,000/mo -> score 4.3/10, $1,088/mo cash flow, IRR 4.3%",
-    "asking_score": 4.286785697330672,
+    "best_case": "At asking $539,500, best tested rent $6,000/mo -> score 4.5/10, $1,152/mo cash flow, IRR 4.6%",
+    "asking_score": 4.486865042902641,
     "asking_verdict": "PASS",
     "asking_case": {
-      "price": 549500,
+      "price": 539500,
       "rent": 6000,
-      "score": 4.29,
-      "npv": 47719,
-      "irr": 4.27,
-      "cf_mo": 1088,
-      "roi_pct": 120.6
+      "score": 4.49,
+      "npv": 50493,
+      "irr": 4.58,
+      "cf_mo": 1152,
+      "roi_pct": 122
     },
     "grid_best_score": 6.475029954689725,
     "grid_best_verdict": "CONDITIONAL",
-    "rent_needed_at_ask": 6800,
+    "rent_needed_at_ask": 6725,
     "max_price_at_top_rent": 450000,
-    "cash_needed": 238365,
+    "cash_needed": 235665,
     "passing_combos": 0,
     "top": [
       {
