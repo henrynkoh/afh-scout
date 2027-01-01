@@ -1,6 +1,6 @@
 # AFH feasibility: 5538 55th Loop SE, Olympia, WA 98513
 
-Run 2026-12-31 · NWMLS · NWMLS #2611369 · 
+Run 2027-01-01 · NWMLS · NWMLS #2611369 · 
 
 List price **$549,000** · 4 bd / 3 ba · 2137 sf · ? built · ? County · garage: no / unknown
 

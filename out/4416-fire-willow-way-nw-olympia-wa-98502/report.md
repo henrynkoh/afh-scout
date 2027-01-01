@@ -1,6 +1,6 @@
 # AFH feasibility: 4416 Fire Willow Way NW, Olympia, WA 98502
 
-Run 2026-12-31 · NWMLS · NWMLS #2577294 · 
+Run 2027-01-01 · NWMLS · NWMLS #2577294 · 
 
 List price **$482,375** · 3 bd / 3 ba · 1582 sf · ? built · ? County · garage: no / unknown
 

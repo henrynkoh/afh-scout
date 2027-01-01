@@ -1,6 +1,6 @@
 # AFH feasibility: 6209 Ruddell Rd SE, Lacey, WA 98513
 
-Run 2026-12-31 · NWMLS · NWMLS #2601580 · 
+Run 2027-01-01 · NWMLS · NWMLS #2601580 · 
 
 List price **$469,950** · 3 bd / 2 ba · 1828 sf · ? built · ? County · garage: no / unknown
 

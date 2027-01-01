@@ -1,6 +1,6 @@
 # AFH feasibility: 135 Sunnyside Dr, Centralia, WA 98531
 
-Run 2026-12-31 · NWMLS · NWMLS #2604012 · 
+Run 2027-01-01 · NWMLS · NWMLS #2604012 · 
 
 List price **$499,900** · 3 bd / 2 ba · 1626 sf · ? built · ? County · garage: no / unknown
 

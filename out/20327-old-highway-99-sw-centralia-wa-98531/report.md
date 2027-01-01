@@ -1,6 +1,6 @@
 # AFH feasibility: 20327 Old Highway 99 SW, Centralia, WA 98531
 
-Run 2026-12-31 · NWMLS · NWMLS #2547010 · 
+Run 2027-01-01 · NWMLS · NWMLS #2547010 · 
 
 List price **$475,000** · 3 bd / 1 ba · 1164 sf · ? built · ? County · garage: no / unknown
 

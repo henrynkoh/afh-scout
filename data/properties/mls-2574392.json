@@ -7,29 +7,30 @@
   "city": "Olympia",
   "state": "WA",
   "zip": "98501",
-  "price": 565000,
+  "price": 549950,
   "status": "Active",
   "beds": 5,
   "baths": 3,
   "sqft": 2175,
   "lot_acres": 0.16,
   "on_market": "2026-08-28T00:00:00.000Z",
-  "price_change": -24900,
+  "price_change": -15050,
   "hoa_monthly": 46,
   "type": "Single Family Residence",
   "garage_yn": null,
   "lat": 47.001299,
   "lon": -122.853821,
-  "hero": "https://bpp.mlsgrid.com/images/NWM162367577/8e05b213-3902-457a-b313-a638f0ce9080.jpg",
+  "hero": "https://bpp.mlsgrid.com/images/NWM162367577/03a83a0d-c8dd-4b45-b29d-0d8170b3a331.jpg",
   "nwmls_url": "https://www.nwmls.com/homes-for-sale/98501",
-  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/3129-Horse-Haven-St-SE%2C-Olympia%2C-WA-98501_rb/",
+  "enrich_error": "HTTP 403 for https://www.zillow.com/homes/3129-Horse-Haven-St-SE%2C-Olympia%2C-WA-98501_rb/",
+  "slug": "3129-horse-haven-st-se-olympia-wa-98501",
   "screen": {
-    "pass": false,
+    "pass": true,
     "checks": [
       {
         "name": "Listing price inside scenario band",
-        "state": "fail",
-        "value": 565000,
+        "state": "pass",
+        "value": 549950,
         "rule": "$450,000 - $550,000"
       },
       {
@@ -75,14 +76,72 @@
         "rule": "Thurston / Lewis levy table"
       }
     ],
-    "fails": [
-      "Listing price inside scenario band"
-    ],
+    "fails": [],
     "unknowns": [
       "Garage to convert",
       "Public sewer",
       "County tax rate known"
     ],
     "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2027-01-01",
+    "best_score": 4.112928104094746,
+    "verdict": "PASS",
+    "best_case": "At asking $549,950, best tested rent $6,000/mo -> score 4.1/10, $1,039/mo cash flow, IRR 4.0%",
+    "asking_score": 4.112928104094746,
+    "asking_verdict": "PASS",
+    "asking_case": {
+      "price": 549950,
+      "rent": 6000,
+      "score": 4.11,
+      "npv": 44673,
+      "irr": 4.01,
+      "cf_mo": 1039,
+      "roi_pct": 119.3
+    },
+    "grid_best_score": 6.270066357208707,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6850,
+    "max_price_at_top_rent": 440000,
+    "cash_needed": 238487,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.27,
+        "irr": 7.4,
+        "cf_mo": 1672
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.63,
+        "irr": 6.46,
+        "cf_mo": 1514
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.07,
+        "irr": 5.58,
+        "cf_mo": 1356
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.61,
+        "irr": 4.77,
+        "cf_mo": 1197
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.36,
+        "irr": 4.26,
+        "cf_mo": 1179
+      }
+    ]
   }
 }

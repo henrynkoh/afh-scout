@@ -1,6 +1,6 @@
 # AFH feasibility: 7629 Rushmore Way NE, Lacey, WA 98516
 
-Run 2026-12-31 · NWMLS · NWMLS #2611176 · 
+Run 2027-01-01 · NWMLS · NWMLS #2611176 · 
 
 List price **$460,000** · 3 bd / 3 ba · 1752 sf · ? built · ? County · garage: no / unknown
 

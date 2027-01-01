@@ -1,6 +1,6 @@
 # AFH feasibility: 6036 Chetshire Lane SE, Olympia, WA 98513
 
-Run 2026-12-31 · NWMLS · NWMLS #2588585 · 
+Run 2027-01-01 · NWMLS · NWMLS #2588585 · 
 
 List price **$459,950** · 3 bd / 3 ba · 1674 sf · ? built · ? County · garage: no / unknown
 

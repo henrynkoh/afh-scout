@@ -1,0 +1,147 @@
+{
+  "source": "NWMLS",
+  "source_area": "98513",
+  "mls_id": "2487937",
+  "address": "9310 Pinedrop Dr SE, Olympia, WA 98513",
+  "street": "9310 Pinedrop Dr SE",
+  "city": "Olympia",
+  "state": "WA",
+  "zip": "98513",
+  "price": 494950,
+  "status": "Active",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1700,
+  "lot_acres": 0.24,
+  "on_market": "2026-03-13T00:00:00.000Z",
+  "price_change": -5000,
+  "hoa_monthly": 21.787499999999998,
+  "type": "Single Family Residence",
+  "garage_yn": null,
+  "lat": 47.046184,
+  "lon": -122.741647,
+  "hero": "https://bpp.mlsgrid.com/images/NWM157357806/13e0ced1-b90f-4e4f-904d-064ccd060029.jpg",
+  "nwmls_url": "https://www.nwmls.com/homes-for-sale/98513",
+  "enrich_error": "HTTP 429 for https://www.zillow.com/homes/9310-Pinedrop-Dr-SE%2C-Olympia%2C-WA-98513_rb/",
+  "slug": "9310-pinedrop-dr-se-olympia-wa-98513",
+  "screen": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Listing price inside scenario band",
+        "state": "pass",
+        "value": 494950,
+        "rule": "$450,000 - $550,000"
+      },
+      {
+        "name": "Actively for sale",
+        "state": "pass",
+        "value": "Active",
+        "rule": "Active / coming soon"
+      },
+      {
+        "name": "Single-family residence",
+        "state": "pass",
+        "value": "Single Family Residence",
+        "rule": "Detached house (AFH occupancy)"
+      },
+      {
+        "name": "Bedrooms for the existing home",
+        "state": "pass",
+        "value": 3,
+        "rule": ">= 3 bd in main home"
+      },
+      {
+        "name": "Garage to convert",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Measured >= 400 sf garage (2 bedrooms needs ~500-689 sf, 3 needs ~690-736 sf)"
+      },
+      {
+        "name": "HOA carry",
+        "state": "pass",
+        "value": "$21.787499999999998/mo",
+        "rule": "<= $1,200/yr"
+      },
+      {
+        "name": "Public sewer",
+        "state": "unknown",
+        "value": "not stated",
+        "rule": "Public sewer preferred; septic needs health jurisdiction capacity sign-off"
+      },
+      {
+        "name": "County tax rate known",
+        "state": "unknown",
+        "value": "unknown",
+        "rule": "Thurston / Lewis levy table"
+      }
+    ],
+    "fails": [],
+    "unknowns": [
+      "Garage to convert",
+      "Public sewer",
+      "County tax rate known"
+    ],
+    "garage_beds": null
+  },
+  "last_result": {
+    "run_date": "2027-01-01",
+    "best_score": 5.247352913733767,
+    "verdict": "MARGINAL",
+    "best_case": "At asking $494,950, best tested rent $6,000/mo -> score 5.2/10, $1,412/mo cash flow, IRR 5.9%",
+    "asking_score": 5.247352913733767,
+    "asking_verdict": "MARGINAL",
+    "asking_case": {
+      "price": 494950,
+      "rent": 6000,
+      "score": 5.25,
+      "npv": 61463,
+      "irr": 5.9,
+      "cf_mo": 1412,
+      "roi_pct": 128
+    },
+    "grid_best_score": 6.377589128872041,
+    "grid_best_verdict": "CONDITIONAL",
+    "rent_needed_at_ask": 6400,
+    "max_price_at_top_rent": 445000,
+    "cash_needed": 223637,
+    "passing_combos": 0,
+    "top": [
+      {
+        "price": 450000,
+        "rent": 6000,
+        "score": 6.38,
+        "irr": 7.56,
+        "cf_mo": 1697
+      },
+      {
+        "price": 475000,
+        "rent": 6000,
+        "score": 5.73,
+        "irr": 6.61,
+        "cf_mo": 1538
+      },
+      {
+        "price": 500000,
+        "rent": 6000,
+        "score": 5.15,
+        "irr": 5.73,
+        "cf_mo": 1380
+      },
+      {
+        "price": 525000,
+        "rent": 6000,
+        "score": 4.69,
+        "irr": 4.91,
+        "cf_mo": 1222
+      },
+      {
+        "price": 450000,
+        "rent": 5375,
+        "score": 4.44,
+        "irr": 4.41,
+        "cf_mo": 1203
+      }
+    ]
+  }
+}
