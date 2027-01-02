@@ -1,6 +1,6 @@
 # AFH feasibility: 494 Cremini Loop NE #76, Lacey, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2577558 · 
+Run 2027-01-02 · NWMLS · NWMLS #2577558 · 
 
 List price **$469,995** · 3 bd / 3 ba · 1392 sf · ? built · ? County · garage: no / unknown
 

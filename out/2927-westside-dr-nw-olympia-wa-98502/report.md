@@ -1,6 +1,6 @@
 # AFH feasibility: 2927 Westside Dr NW, Olympia, WA 98502
 
-Run 2027-01-01 · NWMLS · NWMLS #2587271 · 
+Run 2027-01-02 · NWMLS · NWMLS #2587271 · 
 
 List price **$489,900** · 4 bd / 3 ba · 2060 sf · ? built · ? County · garage: no / unknown
 

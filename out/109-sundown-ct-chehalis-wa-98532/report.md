@@ -1,6 +1,6 @@
 # AFH feasibility: 109 Sundown Ct, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2603751 · 
+Run 2027-01-02 · NWMLS · NWMLS #2603751 · 
 
 List price **$499,000** · 3 bd / 3 ba · 2318 sf · ? built · ? County · garage: no / unknown
 

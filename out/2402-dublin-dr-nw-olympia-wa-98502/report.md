@@ -1,6 +1,6 @@
 # AFH feasibility: 2402 Dublin Dr NW, Olympia, WA 98502
 
-Run 2027-01-01 · NWMLS · NWMLS #2604178 · 
+Run 2027-01-02 · NWMLS · NWMLS #2604178 · 
 
 List price **$549,950** · 4 bd / 2 ba · 2168 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 1251 S Yew St, Centralia, WA 98531
 
-Run 2027-01-01 · NWMLS · NWMLS #2569521 · 
+Run 2027-01-02 · NWMLS · NWMLS #2569521 · 
 
 List price **$450,000** · 4 bd / 2 ba · 1824 sf · ? built · ? County · garage: no / unknown
 

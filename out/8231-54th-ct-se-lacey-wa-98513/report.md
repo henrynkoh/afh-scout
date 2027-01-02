@@ -1,6 +1,6 @@
 # AFH feasibility: 8231 54th Ct SE, Lacey, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2601061 · 
+Run 2027-01-02 · NWMLS · NWMLS #2601061 · 
 
 List price **$519,000** · 4 bd / 3 ba · 2337 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 8609 Lake Forest Dr SE, Lacey, WA 98503
 
-Run 2027-01-01 · NWMLS · NWMLS #2569403 · 
+Run 2027-01-02 · NWMLS · NWMLS #2569403 · 
 
 List price **$450,000** · 4 bd / 2 ba · 1528 sf · ? built · ? County · garage: no / unknown
 

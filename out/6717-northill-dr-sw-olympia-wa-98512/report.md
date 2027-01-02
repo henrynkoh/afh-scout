@@ -1,6 +1,6 @@
 # AFH feasibility: 6717 Northill Dr SW, Olympia, WA 98512
 
-Run 2027-01-01 · NWMLS · NWMLS #2560986 · 
+Run 2027-01-02 · NWMLS · NWMLS #2560986 · 
 
 List price **$499,900** · 3 bd / 3 ba · 2301 sf · ? built · ? County · garage: no / unknown
 

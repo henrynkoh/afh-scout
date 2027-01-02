@@ -1,6 +1,6 @@
 # AFH feasibility: 6721 Steamer Dr SE, Lacey, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2611528 · 
+Run 2027-01-02 · NWMLS · NWMLS #2611528 · 
 
 List price **$520,000** · 4 bd / 3 ba · 2170 sf · ? built · ? County · garage: no / unknown
 

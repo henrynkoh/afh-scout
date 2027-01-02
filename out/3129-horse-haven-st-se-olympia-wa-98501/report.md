@@ -1,6 +1,6 @@
 # AFH feasibility: 3129 Horse Haven St SE, Olympia, WA 98501
 
-Run 2027-01-01 · NWMLS · NWMLS #2574392 · 
+Run 2027-01-02 · NWMLS · NWMLS #2574392 · 
 
 List price **$549,950** · 5 bd / 3 ba · 2175 sf · ? built · ? County · garage: no / unknown
 

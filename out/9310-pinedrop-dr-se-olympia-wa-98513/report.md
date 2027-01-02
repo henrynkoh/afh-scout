@@ -1,6 +1,6 @@
 # AFH feasibility: 9310 Pinedrop Dr SE, Olympia, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2487937 · 
+Run 2027-01-02 · NWMLS · NWMLS #2487937 · 
 
 List price **$494,950** · 3 bd / 2 ba · 1700 sf · ? built · ? County · garage: no / unknown
 

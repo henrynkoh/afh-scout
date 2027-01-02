@@ -1,6 +1,6 @@
 # AFH feasibility: 4698 Lambskin St SW, Tumwater, WA 98512
 
-Run 2027-01-01 · NWMLS · NWMLS #2607018 · 
+Run 2027-01-02 · NWMLS · NWMLS #2607018 · 
 
 List price **$525,000** · 4 bd / 3 ba · 2297 sf · ? built · ? County · garage: no / unknown
 

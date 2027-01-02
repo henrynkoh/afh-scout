@@ -1,6 +1,6 @@
 # AFH feasibility: 6129 Carlycole Pl SE, Olympia, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2610561 · 
+Run 2027-01-02 · NWMLS · NWMLS #2610561 · 
 
 List price **$489,990** · 3 bd / 3 ba · 1797 sf · ? built · ? County · garage: no / unknown
 

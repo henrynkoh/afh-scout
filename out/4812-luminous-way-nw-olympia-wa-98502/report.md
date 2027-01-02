@@ -1,6 +1,6 @@
 # AFH feasibility: 4812 Luminous Way NW, Olympia, WA 98502
 
-Run 2027-01-01 · NWMLS · NWMLS #2481419 · 
+Run 2027-01-02 · NWMLS · NWMLS #2481419 · 
 
 List price **$499,950** · 3 bd / 3 ba · 2230 sf · ? built · ? County · garage: no / unknown
 

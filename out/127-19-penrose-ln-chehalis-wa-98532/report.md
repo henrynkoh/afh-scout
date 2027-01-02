@@ -1,6 +1,6 @@
 # AFH feasibility: 127-19 Penrose Ln, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2588444 · 
+Run 2027-01-02 · NWMLS · NWMLS #2588444 · 
 
 List price **$549,500** · 4 bd / 3 ba · 1912 sf · ? built · ? County · garage: no / unknown
 

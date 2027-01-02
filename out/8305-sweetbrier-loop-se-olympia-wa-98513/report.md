@@ -1,6 +1,6 @@
 # AFH feasibility: 8305 Sweetbrier Loop SE, Olympia, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2530000 · 
+Run 2027-01-02 · NWMLS · NWMLS #2530000 · 
 
 List price **$519,999** · 3 bd / 3 ba · 1897 sf · ? built · ? County · garage: no / unknown
 

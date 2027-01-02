@@ -1,6 +1,6 @@
 # AFH feasibility: 3905 Cooper Crest Dr NW, Olympia, WA 98502
 
-Run 2027-01-01 · NWMLS · NWMLS #2589164 · 
+Run 2027-01-02 · NWMLS · NWMLS #2589164 · 
 
 List price **$515,000** · 5 bd / 3 ba · 2252 sf · ? built · ? County · garage: no / unknown
 

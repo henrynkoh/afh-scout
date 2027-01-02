@@ -1,6 +1,6 @@
 # AFH feasibility: 8038 Kenton Ln SE, Tumwater, WA 98501
 
-Run 2027-01-01 · NWMLS · NWMLS #2593999 · 
+Run 2027-01-02 · NWMLS · NWMLS #2593999 · 
 
 List price **$465,000** · 3 bd / 2 ba · 1650 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 283 Middle Fork Rd, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2572983 · 
+Run 2027-01-02 · NWMLS · NWMLS #2572983 · 
 
 List price **$499,500** · 3 bd / 2 ba · 1806 sf · ? built · ? County · garage: no / unknown
 

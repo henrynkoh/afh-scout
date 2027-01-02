@@ -1,6 +1,6 @@
 # AFH feasibility: 106 Pine Hollow Dr, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2611861 · 
+Run 2027-01-02 · NWMLS · NWMLS #2611861 · 
 
 List price **$534,990** · 3 bd / 3 ba · 2155 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 2145 Rice Rd, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2609443 · 
+Run 2027-01-02 · NWMLS · NWMLS #2609443 · 
 
 List price **$475,000** · 3 bd / 2 ba · 1490 sf · ? built · ? County · garage: no / unknown
 

@@ -1,6 +1,6 @@
 # AFH feasibility: 4101 Teakwood Ct SE, Lacey, WA 98503
 
-Run 2027-01-01 · NWMLS · NWMLS #2598927 · 
+Run 2027-01-02 · NWMLS · NWMLS #2598927 · 
 
 List price **$524,999** · 3 bd / 2 ba · 2211 sf · ? built · ? County · garage: no / unknown
 

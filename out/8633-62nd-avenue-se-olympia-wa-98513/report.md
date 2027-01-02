@@ -1,6 +1,6 @@
 # AFH feasibility: 8633 62nd Avenue SE, Olympia, WA 98513
 
-Run 2027-01-01 · NWMLS · NWMLS #2608909 · 
+Run 2027-01-02 · NWMLS · NWMLS #2608909 · 
 
 List price **$534,990** · 4 bd / 3 ba · 2745 sf · ? built · ? County · garage: no / unknown
 

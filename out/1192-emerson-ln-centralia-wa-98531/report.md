@@ -1,6 +1,6 @@
 # AFH feasibility: 1192 Emerson Ln, Centralia, WA 98531
 
-Run 2027-01-01 · NWMLS · NWMLS #2551207 · 
+Run 2027-01-02 · NWMLS · NWMLS #2551207 · 
 
 List price **$505,000** · 3 bd / 2 ba · 1483 sf · ? built · ? County · garage: no / unknown
 

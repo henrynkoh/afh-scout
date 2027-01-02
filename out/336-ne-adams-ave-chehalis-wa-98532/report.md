@@ -1,6 +1,6 @@
 # AFH feasibility: 336 NE Adams Ave, Chehalis, WA 98532
 
-Run 2027-01-01 · NWMLS · NWMLS #2562322 · 
+Run 2027-01-02 · NWMLS · NWMLS #2562322 · 
 
 List price **$485,000** · 4 bd / 2 ba · 2186 sf · ? built · ? County · garage: no / unknown
 
